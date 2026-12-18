@@ -11,7 +11,7 @@
 ![](https://github-readme-stats.vercel.app/api?username=chrisholloway5&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=chrisholloway5&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-[![trophy](https://stars-henna-chi.vercel.app/?username=chrisholloway5&theme=onedark)](https://github.com/chrisholloway5/stars)
+[![](https://stars-henna-chi.vercel.app/?username=chrisholloway5&theme=onedark)](https://github.com/chrisholloway5/stars)
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
 
