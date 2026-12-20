@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 84" width="386" height="84" role="img" aria-labelledby="t d">
+  <title id="t">Buy me a coffee</title>
+  <desc id="d">A pill-shaped button outlined in a violet gradient, with a coffee cup icon and the label Buy me a coffee. A bright signal travels round the outline while steam rises from the cup.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="80">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .pill, .ln { fill: none; stroke: url(#g); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .pill { fill: var(--soft); fill-opacity: .6; }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 3; stroke-linecap: round; opacity: 0; }
+    .s1 { stroke-opacity: .26; stroke-dasharray: .1584 .8416; }
+    .s2 { stroke-opacity: .4; stroke-dasharray: .1056 .8944; }
+    .s3 { stroke-opacity: .75; stroke-dasharray: .0528 .9472; }
+    .s4 { stroke-width: 6.5; stroke-dasharray: .0001 .9999; }
+    .label { font: 600 28px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .ico { transform-origin: 69px 42px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pill { stroke-dasharray: 1; animation: draw 1s cubic-bezier(.55,.06,.2,1) .1s both; }
+      .ico { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .45s both; }
+      .label { animation: rise .6s cubic-bezier(.2,.7,.2,1) .55s both; }
+      .sig { animation: fade .6s ease-out 1.1s both; }
+      .sig path { animation: orbit 6s linear -4s infinite; }
+      .w { animation: steam 3s ease-out infinite; }
+      .w2 { animation-delay: -2s; }
+      .w3 { animation-delay: -1s; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1; } }
+      @keyframes steam { 0% { opacity: 0; transform: translateY(3px); } 30%, 60% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
+    }
+  </style>
+  <!-- The pill is the button itself: a soft tint and a gradient outline that draws on. -->
+  <path class="pill" pathLength="1" d="M5.5 42A36.5 36.5 0 0 1 42 5.5H344A36.5 36.5 0 0 1 344 78.5H42A36.5 36.5 0 0 1 5.5 42Z"/>
+  <!-- A signal with a fading tail travels clockwise round the outline. -->
+  <g class="sig">
+    <path class="s1" pathLength="1" d="M193 5.5H42A36.5 36.5 0 0 0 42 78.5H344A36.5 36.5 0 0 0 344 5.5Z"/>
+    <path class="s2" pathLength="1" d="M193 5.5H42A36.5 36.5 0 0 0 42 78.5H344A36.5 36.5 0 0 0 344 5.5Z"/>
+    <path class="s3" pathLength="1" d="M193 5.5H42A36.5 36.5 0 0 0 42 78.5H344A36.5 36.5 0 0 0 344 5.5Z"/>
+    <path class="s4" pathLength="1" d="M193 5.5H42A36.5 36.5 0 0 0 42 78.5H344A36.5 36.5 0 0 0 344 5.5Z"/>
+  </g>
+  <!-- Cup: three wisps of steam rise and fade in turn. -->
+  <g class="ico">
+    <path class="ln" d="M53.5 39H78.5V50a9 9 0 0 1-9 9H62.5a9 9 0 0 1-9-9Z"/>
+    <path class="ln" d="M78.5 43h2a5.25 5.25 0 0 1 0 10.5h-2.7"/>
+    <path class="ln w" d="M59.5 33.5q-2.4-2.4 0-4.75t0-4.75"/>
+    <path class="ln w w2" d="M66 33.5q-2.8-3 0-6t0-6"/>
+    <path class="ln w w3" d="M72.5 33.5q-2.4-2.4 0-4.75t0-4.75"/>
+  </g>
+  <!-- EDIT: label -->
+  <text class="label" x="99" y="51.5">Buy me a coffee</text>
+</svg>

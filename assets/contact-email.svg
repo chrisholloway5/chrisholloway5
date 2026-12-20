@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 84" width="300" height="84" role="img" aria-labelledby="t d">
+  <title id="t">Email me</title>
+  <desc id="d">A pill-shaped button outlined in a violet gradient, with an envelope icon and the label Email me. A bright signal travels round the outline while the envelope opens and a letter slides out.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="80">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="49" y="0" width="40" height="30"/></clipPath>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .pill, .ln { fill: none; stroke: url(#g); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .pill { fill: var(--soft); fill-opacity: .6; }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 3; stroke-linecap: round; opacity: 0; }
+    .s1 { stroke-opacity: .26; stroke-dasharray: .1996 .8004; }
+    .s2 { stroke-opacity: .4; stroke-dasharray: .1331 .8669; }
+    .s3 { stroke-opacity: .75; stroke-dasharray: .0665 .9335; }
+    .s4 { stroke-width: 6.5; stroke-dasharray: .0001 .9999; }
+    .label { font: 600 28px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .ico { transform-origin: 69px 42px; }
+    .flap { transform-origin: 69px 30px; }
+    .letter { transform: translateY(16px); }
+    .note { stroke: var(--signal); }
+    @media (prefers-reduced-motion: no-preference) {
+      .pill { stroke-dasharray: 1; animation: draw 1s cubic-bezier(.55,.06,.2,1) .1s both; }
+      .ico { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .45s both; }
+      .label { animation: rise .6s cubic-bezier(.2,.7,.2,1) .55s both; }
+      .sig { animation: fade .6s ease-out 1.1s both; }
+      .sig path { animation: orbit 4.8s linear infinite; }
+      .flap { animation: flap 6s ease-in-out 1.4s infinite; }
+      .letter { animation: letter 6s ease-in-out 1.4s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1; } }
+      @keyframes flap { 0%, 4% { transform: scaleY(1); } 14%, 78% { transform: scaleY(0); } 90%, 100% { transform: scaleY(1); } }
+      @keyframes letter { 0%, 12% { transform: translateY(16px); } 27% { transform: translateY(-1.5px); } 33%, 62% { transform: translateY(0); } 76%, 100% { transform: translateY(16px); } }
+    }
+  </style>
+  <!-- The pill is the button itself: a soft tint and a gradient outline that draws on. -->
+  <path class="pill" pathLength="1" d="M5.5 42A36.5 36.5 0 0 1 42 5.5H258A36.5 36.5 0 0 1 258 78.5H42A36.5 36.5 0 0 1 5.5 42Z"/>
+  <!-- A signal with a fading tail travels clockwise round the outline. -->
+  <g class="sig">
+    <path class="s1" pathLength="1" d="M150 5.5H42A36.5 36.5 0 0 0 42 78.5H258A36.5 36.5 0 0 0 258 5.5Z"/>
+    <path class="s2" pathLength="1" d="M150 5.5H42A36.5 36.5 0 0 0 42 78.5H258A36.5 36.5 0 0 0 258 5.5Z"/>
+    <path class="s3" pathLength="1" d="M150 5.5H42A36.5 36.5 0 0 0 42 78.5H258A36.5 36.5 0 0 0 258 5.5Z"/>
+    <path class="s4" pathLength="1" d="M150 5.5H42A36.5 36.5 0 0 0 42 78.5H258A36.5 36.5 0 0 0 258 5.5Z"/>
+  </g>
+  <!-- Envelope: the flap lifts, a letter slides out, then back. -->
+  <g class="ico">
+    <rect class="ln" x="52.5" y="30" width="33" height="24" rx="4.5"/>
+    <path class="ln" d="M53.8 31.3L66.6 41.6Q69 43.5 71.4 41.6L84.2 31.3"/>
+    <g clip-path="url(#c)">
+      <g class="letter">
+        <path class="ln" d="M57 32V18.5a2.5 2.5 0 0 1 2.5-2.5h19a2.5 2.5 0 0 1 2.5 2.5V32"/>
+        <path class="ln note" d="M63 23H75"/>
+      </g>
+    </g>
+    <path class="ln flap" d="M53.8 31.3L66.6 41.6Q69 43.5 71.4 41.6L84.2 31.3"/>
+  </g>
+  <!-- EDIT: label -->
+  <text class="label" x="99" y="51.5">Email me</text>
+</svg>

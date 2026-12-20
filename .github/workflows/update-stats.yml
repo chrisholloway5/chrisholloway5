@@ -1,0 +1,33 @@
+name: Update GitHub stats
+
+# Regenerates assets/stats-*.svg and assets/languages-*.svg from public GitHub data
+# and commits them when they have changed.
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day at 05:17 UTC
+  workflow_dispatch: # also runnable by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Regenerate the statistics graphics
+        run: node .github/scripts/update-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the graphics if they changed
+        run: |
+          if [ -n "$(git status --porcelain assets)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/stats-light.svg assets/stats-dark.svg assets/languages-light.svg assets/languages-dark.svg
+            git commit -m "Update GitHub stats"
+            git push
+          fi

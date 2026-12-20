@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-labelledby="t d">
+  <title id="t">Toolbox</title>
+  <desc id="d">Three rows of technology names in rounded pills, scrolling slowly sideways. Row one: PHP, Python, Rust, JavaScript, TypeScript, Java, Kotlin, C++, C#, Solidity, Shell, HTML5, CSS3, Laravel, Symfony, CodeIgniter, Django, React, React Native, React Query, Angular, AngularJS, Node.js, .NET, WordPress. Row two: Zen Cart, WooCommerce, Magento, Shopify, Stripe, PayPal, Sage Pay, Klarna, MySQL, MariaDB, PostgreSQL, SQLite, Microsoft SQL Server, Redis, Elasticsearch, Firebase. Row three: Linux, Windows Server, hMailServer, Apache, Nginx, LiteSpeed, Apache Tomcat, Cloudflare, Docker, Git, npm, Gradle, Apache Maven, Postman, Swagger, Raspberry Pi, Windows Terminal, Adobe Photoshop.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <!-- Edge fade: a mask, not a painted rectangle, so it works on any page background. -->
+    <linearGradient id="f">
+      <stop class="mk" offset="0"/>
+      <stop class="mw" offset="0.1"/>
+      <stop class="mw" offset="0.9"/>
+      <stop class="mk" offset="1"/>
+    </linearGradient>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="176">
+      <rect width="1200" height="176" fill="url(#f)"/>
+    </mask>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    /* Mask values, not page colours: white shows the rows, black hides them. */
+    .mw { stop-color: white; } .mk { stop-color: black; }
+    .set rect { fill: var(--soft); fill-opacity: .5; stroke: url(#g); stroke-width: 2; stroke-opacity: .55; }
+    .set text { font: 600 21px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); text-rendering: geometricPrecision; }
+    /* On a phone the image is small: enlarge the rows so that fewer, larger pills are on show. */
+    @media (max-width: 480px) {
+      .lane1 { transform: translate(-205.6px, 4px) scale(1.2); }
+      .lane2 { transform: translate(-117.2px, 64px) scale(1.2); }
+      .lane3 { transform: translate(-458px, 124px) scale(1.2); }
+      .set text { font-size: 24px; transform: translateY(1.1px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .track1 { animation: scroll1 70s linear infinite; }
+      .track2 { animation: scroll2 64s linear infinite; }
+      .track3 { animation: scroll3 78s linear infinite; }
+      .glide1 { animation: coast-l 1.5s cubic-bezier(.2,.7,.2,1) both; }
+      .glide2 { animation: coast-r 1.5s cubic-bezier(.2,.7,.2,1) 0.1s both; }
+      .glide3 { animation: coast-l 1.5s cubic-bezier(.2,.7,.2,1) 0.2s both; }
+      @keyframes scroll1 { from { transform: translateX(0); } to { transform: translateX(-3398px); } }
+      @keyframes scroll2 { from { transform: translateX(-2525px); } to { transform: translateX(0); } }
+      @keyframes scroll3 { from { transform: translateX(0); } to { transform: translateX(-3027px); } }
+      @keyframes coast-l { from { transform: translateX(110px); } to { transform: translateX(0); } }
+      @keyframes coast-r { from { transform: translateX(-110px); } to { transform: translateX(0); } }
+    }
+  </style>
+  <!-- Each row is one set of pills shown twice; sliding the pair by exactly one set width makes the loop seamless.
+       The names are plain text: to rename one, retype it and keep it about as long (its pill is sized for it).
+       To add, remove or reorder pills, change the lists in build-ticker.mjs and run it again: it recomputes
+       every position, each set width (the x of the use element) and the matching distance in the keyframes. -->
+  <g mask="url(#m)">
+    <!-- EDIT: row 1 names (scrolls left, one loop in 70 s). -->
+    <g class="lane1" transform="translate(-150 6)">
+      <g class="glide1">
+        <g class="track1">
+          <g id="s1" class="set" text-anchor="middle">
+            <rect x="278" width="87" height="40" rx="20"/><text x="321.5" y="27">PHP</text>
+            <rect x="379" width="119" height="40" rx="20"/><text x="438.5" y="27">Python</text>
+            <rect x="512" width="89" height="40" rx="20"/><text x="556.5" y="27">Rust</text>
+            <rect x="615" width="152" height="40" rx="20"/><text x="691" y="27">JavaScript</text>
+            <rect x="781" width="158" height="40" rx="20"/><text x="860" y="27">TypeScript</text>
+            <rect x="953" width="88" height="40" rx="20"/><text x="997" y="27">Java</text>
+            <rect x="1055" width="106" height="40" rx="20"/><text x="1108" y="27">Kotlin</text>
+            <rect x="1175" width="89" height="40" rx="20"/><text x="1219.5" y="27">C++</text>
+            <rect x="1278" width="70" height="40" rx="20"/><text x="1313" y="27">C#</text>
+            <rect x="1362" width="123" height="40" rx="20"/><text x="1423.5" y="27">Solidity</text>
+            <rect x="1499" width="94" height="40" rx="20"/><text x="1546" y="27">Shell</text>
+            <rect x="1607" width="120" height="40" rx="20"/><text x="1667" y="27">HTML5</text>
+            <rect x="1741" width="96" height="40" rx="20"/><text x="1789" y="27">CSS3</text>
+            <rect x="1851" width="119" height="40" rx="20"/><text x="1910.5" y="27">Laravel</text>
+            <rect x="1984" width="137" height="40" rx="20"/><text x="2052.5" y="27">Symfony</text>
+            <rect x="2135" width="171" height="40" rx="20"/><text x="2220.5" y="27">CodeIgniter</text>
+            <rect x="2320" width="120" height="40" rx="20"/><text x="2380" y="27">Django</text>
+            <rect x="2454" width="102" height="40" rx="20"/><text x="2505" y="27">React</text>
+            <rect x="2570" width="180" height="40" rx="20"/><text x="2660" y="27">React Native</text>
+            <rect x="2764" width="175" height="40" rx="20"/><text x="2851.5" y="27">React Query</text>
+            <rect x="2953" width="128" height="40" rx="20"/><text x="3017" y="27">Angular</text>
+            <rect x="3095" width="151" height="40" rx="20"/><text x="3170.5" y="27">AngularJS</text>
+            <rect x="3260" width="124" height="40" rx="20"/><text x="3322" y="27">Node.js</text>
+            <rect x="0" width="91" height="40" rx="20"/><text x="45.5" y="27">.NET</text>
+            <rect x="105" width="159" height="40" rx="20"/><text x="184.5" y="27">WordPress</text>
+          </g>
+          <use href="#s1" x="3398"/>
+        </g>
+      </g>
+    </g>
+    <!-- EDIT: row 2 names (scrolls right, one loop in 64 s). -->
+    <g class="lane2" transform="translate(-88 68)">
+      <g class="glide2">
+        <g class="track2">
+          <g id="s2" class="set" text-anchor="middle">
+            <rect x="146" width="134" height="40" rx="20"/><text x="213" y="27">Zen Cart</text>
+            <rect x="294" width="212" height="40" rx="20"/><text x="400" y="27">WooCommerce</text>
+            <rect x="520" width="141" height="40" rx="20"/><text x="590.5" y="27">Magento</text>
+            <rect x="675" width="124" height="40" rx="20"/><text x="737" y="27">Shopify</text>
+            <rect x="813" width="106" height="40" rx="20"/><text x="866" y="27">Stripe</text>
+            <rect x="933" width="113" height="40" rx="20"/><text x="989.5" y="27">PayPal</text>
+            <rect x="1060" width="140" height="40" rx="20"/><text x="1130" y="27">Sage Pay</text>
+            <rect x="1214" width="110" height="40" rx="20"/><text x="1269" y="27">Klarna</text>
+            <rect x="1338" width="119" height="40" rx="20"/><text x="1397.5" y="27">MySQL</text>
+            <rect x="1471" width="136" height="40" rx="20"/><text x="1539" y="27">MariaDB</text>
+            <rect x="1621" width="169" height="40" rx="20"/><text x="1705.5" y="27">PostgreSQL</text>
+            <rect x="1804" width="112" height="40" rx="20"/><text x="1860" y="27">SQLite</text>
+            <rect x="1930" width="273" height="40" rx="20"/><text x="2066.5" y="27">Microsoft SQL Server</text>
+            <rect x="2217" width="100" height="40" rx="20"/><text x="2267" y="27">Redis</text>
+            <rect x="2331" width="180" height="40" rx="20"/><text x="2421" y="27">Elasticsearch</text>
+            <rect x="0" width="132" height="40" rx="20"/><text x="66" y="27">Firebase</text>
+          </g>
+          <use href="#s2" x="2525"/>
+        </g>
+      </g>
+    </g>
+    <!-- EDIT: row 3 names (scrolls left, one loop in 78 s). -->
+    <g class="lane3" transform="translate(-355 130)">
+      <g class="glide3">
+        <g class="track3">
+          <g id="s3" class="set" text-anchor="middle">
+            <rect x="515" width="99" height="40" rx="20"/><text x="564.5" y="27">Linux</text>
+            <rect x="628" width="219" height="40" rx="20"/><text x="737.5" y="27">Windows Server</text>
+            <rect x="861" width="172" height="40" rx="20"/><text x="947" y="27">hMailServer</text>
+            <rect x="1047" width="123" height="40" rx="20"/><text x="1108.5" y="27">Apache</text>
+            <rect x="1184" width="107" height="40" rx="20"/><text x="1237.5" y="27">Nginx</text>
+            <rect x="1305" width="149" height="40" rx="20"/><text x="1379.5" y="27">LiteSpeed</text>
+            <rect x="1468" width="212" height="40" rx="20"/><text x="1574" y="27">Apache Tomcat</text>
+            <rect x="1694" width="155" height="40" rx="20"/><text x="1771.5" y="27">Cloudflare</text>
+            <rect x="1863" width="119" height="40" rx="20"/><text x="1922.5" y="27">Docker</text>
+            <rect x="1996" width="73" height="40" rx="20"/><text x="2032.5" y="27">Git</text>
+            <rect x="2083" width="91" height="40" rx="20"/><text x="2128.5" y="27">npm</text>
+            <rect x="2188" width="113" height="40" rx="20"/><text x="2244.5" y="27">Gradle</text>
+            <rect x="2315" width="204" height="40" rx="20"/><text x="2417" y="27">Apache Maven</text>
+            <rect x="2533" width="137" height="40" rx="20"/><text x="2601.5" y="27">Postman</text>
+            <rect x="2684" width="136" height="40" rx="20"/><text x="2752" y="27">Swagger</text>
+            <rect x="2834" width="179" height="40" rx="20"/><text x="2923.5" y="27">Raspberry Pi</text>
+            <rect x="0" width="246" height="40" rx="20"/><text x="123" y="27">Windows Terminal</text>
+            <rect x="260" width="241" height="40" rx="20"/><text x="380.5" y="27">Adobe Photoshop</text>
+          </g>
+          <use href="#s3" x="3027"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

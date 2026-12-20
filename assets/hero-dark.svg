@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Christopher Holloway</title>
+  <desc id="d">Christopher Holloway, Founder and Director of Progressive Robot. Circuit traces in a violet gradient branch in from the right and end in round nodes, with signals travelling along them.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="310">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop class="sa" offset="0" stop-opacity="0"/>
+      <stop class="sa" offset=".3" stop-opacity="1"/>
+      <stop class="sb" offset=".7" stop-opacity="1"/>
+      <stop class="sb" offset="1" stop-opacity="0"/>
+    </linearGradient>
+    <path id="n1" d="M58 66.1L63.2 54Q60.2 52.1 56.4 50.8Q52.5 49.6 48.7 49Q45 48.4 42 48.4Q33.6 48.4 26.6 51.3Q19.7 54.2 14.6 59.5Q9.5 64.8 6.7 72.2Q4 79.5 4 88.3Q4 96.7 6.5 103.8Q9 111 13.9 116.3Q18.8 121.6 25.8 124.5Q32.9 127.5 42 127.5Q45.4 127.5 49.4 126.8Q53.4 126.2 57.3 125Q61.1 123.9 64 122.3L57.4 109.2Q54.2 110.9 50.3 111.9Q46.3 113 41.9 113Q37.6 113 34 111.2Q30.4 109.4 27.8 106.1Q25.2 102.7 23.7 98.2Q22.1 93.6 22.1 88.1Q22.1 80.3 24.9 74.6Q27.6 69 32.2 65.9Q36.7 62.8 41.9 62.8Q44.9 62.8 47.1 63.2Q49.4 63.5 51.9 64.2Q54.4 64.8 58 66.1M70.8 126L88.2 126L88.2 88.9Q90.1 87.9 92.3 86.8Q94.4 85.7 96.7 85Q99.1 84.2 101 84.2Q104.6 84.2 106.2 86.5Q107.8 88.8 107.8 92.7L107.8 126L125.4 126L125.4 91.5Q125.4 85.3 123.6 80.5Q121.7 75.6 117.5 72.7Q113.3 69.9 106.3 69.9Q102.6 69.9 98.8 70.9Q94.9 71.9 91.4 73.6Q89.7 74.4 88.2 75.3L88.2 46.9L70.8 48.2L70.8 126M135 126L152.6 126L152.6 93.5Q155.3 91.2 158.6 89.4Q161.8 87.7 165 86.7Q168.2 85.7 170.8 85.7L167.2 71.7Q164.3 71.7 160.9 72.9Q157.4 74.1 154.3 75.9Q151.2 77.7 148.9 79.5L144 71.8L135 71.8L135 126M176.1 126L193.7 126L193.7 71.7L176.1 71.7L176.1 126M184.9 64.2Q188.9 64.2 191.8 61.3Q194.6 58.5 194.6 54.5Q194.6 50.5 191.7 47.7Q188.8 44.8 184.9 44.8Q181 44.8 178.1 47.7Q175.2 50.5 175.2 54.5Q175.2 58.5 178.1 61.3Q181 64.2 184.9 64.2M205.8 109.9L200.8 121.3Q203.6 123.4 207.7 124.8Q211.8 126.2 215.6 126.7Q219.5 127.2 221.7 127.2Q232.9 127.2 238.6 122.6Q244.4 117.9 244.4 109.8Q244.4 104.8 241.6 101.4Q238.8 97.9 234.4 95.5Q230.1 93.1 225.6 91.5Q223 90.6 220.8 89.5Q218.6 88.4 218.6 87.1Q218.6 85.7 220.3 84.7Q222 83.7 224.6 83.7Q227.9 83.7 231.4 84.6Q234.8 85.6 238.4 87.1L243.6 75.7Q240.5 73.6 236.9 72.4Q233.3 71.1 229.7 70.6Q226.2 70 224 70Q213.3 70 207.3 74.6Q201.2 79.2 201.2 87.4Q201.2 92.1 204.1 95.4Q206.9 98.8 211.3 101Q215.7 103.3 220 104.8Q222.3 105.4 224 106.3Q225.6 107.2 226.5 108.1Q227.4 109.1 227.4 110.1Q227.4 111.2 226.4 112Q225.3 112.8 223.8 113.2Q222.3 113.7 220.6 113.7Q218.7 113.7 216.1 113.1Q213.6 112.6 210.9 111.7Q208.3 110.9 205.8 109.9M287 86.5L283.9 72.9L271.8 72.9L271.8 56.3L254.3 59L254.3 72.9L246.5 72.9L246.5 86.5L254.3 86.5L254.3 107.1Q254.3 113.8 257.5 118.4Q260.7 123.1 266 125.4Q271.2 127.8 278 127.8Q280.1 127.8 282.7 127.2Q285.2 126.6 287.5 125.6Q289.7 124.7 290.9 123.6L285.9 111.4Q284.1 112.3 282.3 112.7Q280.5 113.1 279 113.1Q275.6 113.1 273.7 110.8Q271.8 108.5 271.8 104.7L271.8 86.5L287 86.5M323 127.2Q314.1 127.2 307.4 124Q300.7 120.7 296.9 114.3Q293.2 107.9 293.2 98.8Q293.3 89.7 297.2 83.3Q301 76.9 307.8 73.5Q314.6 70 323.2 70Q332 70 338.8 73.4Q345.5 76.7 349.3 83.2Q353.1 89.6 353.1 98.9Q353.1 107.7 349.2 114.1Q345.3 120.5 338.5 123.9Q331.7 127.2 323 127.2M323.1 112.8Q326.8 112.8 329.4 111Q332 109.3 333.5 106.2Q335 103 335 98.9Q335 94.8 333.6 91.5Q332.2 88.3 329.5 86.4Q326.9 84.6 323.3 84.6Q319.7 84.6 317 86.4Q314.2 88.1 312.8 91.3Q311.3 94.4 311.3 98.8Q311.3 102.8 312.8 106Q314.2 109.2 316.9 111Q319.5 112.8 323.1 112.8M360.5 150.5L378 149.4L378 125.4Q378.8 125.8 379.6 126Q383.1 127.2 386.4 127.2Q395.2 127.2 401.5 123.8Q407.8 120.4 411.2 114Q414.7 107.5 414.7 98.3Q414.7 89.2 411.2 82.8Q407.8 76.5 401.6 73.2Q395.4 70 387.2 70Q383.1 70 379.4 71.3Q375.7 72.7 372.7 74.9Q372.5 75 372.4 75.2L369.3 71.8L360.5 71.8L360.5 150.5M378 111L378 86.7Q378.4 86.4 379 86Q382 84.1 385.2 84.1Q388.9 84.1 391.5 85.8Q394 87.6 395.3 90.8Q396.7 94 396.7 98.4Q396.7 102.8 395.3 106.2Q394 109.5 391.5 111.4Q389.1 113.2 385.7 113.2Q382.3 113.2 379.1 111.6Q378.5 111.3 378 111M422.7 126L440.1 126L440.1 88.9Q442 87.9 444.2 86.8Q446.3 85.7 448.6 85Q451 84.2 452.9 84.2Q456.5 84.2 458.1 86.5Q459.7 88.8 459.7 92.7L459.7 126L477.3 126L477.3 91.5Q477.3 85.3 475.5 80.5Q473.6 75.6 469.4 72.7Q465.2 69.9 458.2 69.9Q454.5 69.9 450.7 70.9Q446.8 71.9 443.3 73.6Q441.6 74.4 440.1 75.3L440.1 46.9L422.7 48.2L422.7 126M502.5 103.6L537.3 103.6L537.3 98.3Q537.3 90.6 534.6 84.2Q531.9 77.7 526.2 73.9Q520.5 70 511.9 70Q503.6 70 497.2 73.5Q490.9 77.1 487.2 83.5Q483.6 89.9 483.6 98.9Q483.6 107.7 487.4 114.1Q491.3 120.5 498.5 123.9Q505.8 127.3 515.6 127.3Q520.2 127.3 524.2 126.5Q528.3 125.7 531.6 124.2Q534.9 122.8 537.1 121.1L532.2 108.9Q529.2 110.5 525.4 111.8Q521.7 113.1 516.8 113.1Q512.4 113.1 509.5 111.9Q506.5 110.8 504.9 108.6Q503.2 106.5 502.5 103.6M520.7 93.6L502.3 93.6Q502.6 90.7 503.9 88.7Q505.1 86.7 507.1 85.6Q509.1 84.4 511.5 84.4Q514.2 84.4 516.1 85.7Q518 86.9 519.1 88.9Q520.3 90.9 520.7 93.6M544.1 126L561.6 126L561.6 93.5Q564.3 91.2 567.6 89.4Q570.8 87.7 574 86.7Q577.2 85.7 579.8 85.7L576.2 71.7Q573.3 71.7 569.9 72.9Q566.5 74.1 563.3 75.9Q560.2 77.7 558 79.5L553 71.8L544.1 71.8"/>
+    <path id="n2" d="M49.8 228L67.3 228L67.3 151.8L49.8 151.8L49.8 183.2L21.5 183.2L21.5 151.2L4 151.8L4 228L21.5 228L21.5 197L49.8 197L49.8 228M107.3 229.2Q98.4 229.2 91.7 226Q85 222.7 81.2 216.3Q77.5 209.9 77.5 200.8Q77.6 191.7 81.4 185.3Q85.3 178.9 92.1 175.5Q98.9 172 107.5 172Q116.3 172 123.1 175.4Q129.8 178.7 133.6 185.2Q137.4 191.6 137.4 200.9Q137.4 209.7 133.5 216.1Q129.6 222.5 122.8 225.9Q116 229.2 107.3 229.2M107.4 214.8Q111.1 214.8 113.7 213Q116.3 211.3 117.8 208.2Q119.2 205 119.2 200.9Q119.2 196.8 117.8 193.5Q116.4 190.3 113.8 188.4Q111.2 186.6 107.6 186.6Q104 186.6 101.3 188.4Q98.5 190.1 97.1 193.3Q95.6 196.4 95.6 200.8Q95.6 204.8 97.1 208Q98.5 211.2 101.2 213Q103.8 214.8 107.4 214.8M145.2 228L162.7 228L162.7 148.9L145.2 150.2L145.2 228M175.1 228L192.6 228L192.6 148.9L175.1 150.2L175.1 228M230.4 229.2Q221.5 229.2 214.8 226Q208.1 222.7 204.3 216.3Q200.6 209.9 200.6 200.8Q200.7 191.7 204.5 185.3Q208.4 178.9 215.2 175.5Q222 172 230.6 172Q239.4 172 246.1 175.4Q252.9 178.7 256.7 185.2Q260.5 191.6 260.5 200.9Q260.5 209.7 256.6 216.1Q252.6 222.5 245.9 225.9Q239.1 229.2 230.4 229.2M230.5 214.8Q234.2 214.8 236.8 213Q239.4 211.3 240.9 208.2Q242.3 205 242.3 200.9Q242.3 196.8 240.9 193.5Q239.5 190.3 236.9 188.4Q234.3 186.6 230.7 186.6Q227.1 186.6 224.4 188.4Q221.6 190.1 220.2 193.3Q218.7 196.4 218.7 200.8Q218.7 204.8 220.2 208Q221.6 211.2 224.2 213Q226.9 214.8 230.5 214.8M312.9 228L328.2 228L345.9 173.7L328.1 173.7L320.7 204.9L312.6 173.7L295 173.7L287.2 204.9L279.2 171.7L262.5 176.5L279 228L294.4 228L303.5 197.4L312.9 228M364.4 211Q364.4 208.6 366.1 206.8Q367.8 205 370.7 205L379.2 205L379.2 211.8Q377 213.8 374.5 214.8Q372 215.9 369.7 215.9Q368.2 215.9 367 215.2Q365.9 214.6 365.1 213.4Q364.4 212.3 364.4 211M351.9 177L356.6 190.5Q359.6 189 363.7 188Q367.9 187 371.2 187Q374.5 187 376.6 188.9Q378.6 190.7 379 194.2L379.1 194.5L370.6 194.5Q361.3 194.5 355.5 198.5Q349.6 202.5 349.6 211.1Q349.6 219.3 354.6 224.3Q359.5 229.3 369.6 229.3Q373.4 229.3 376.7 227.4Q380.1 225.5 382.9 222.3L387 228L396.8 228L396.8 193.4Q396.8 187 393.9 182.2Q391.1 177.4 385.9 174.7Q380.7 172 373.7 172Q370.4 172 366.2 172.7Q362 173.3 358.2 174.5Q354.4 175.6 351.9 177M420.9 225.6L419.3 229.3Q418.6 231.4 416.2 233.1Q413.8 234.8 410.8 236.2Q407.9 237.6 405.3 238.8L411.3 252.8Q416.4 251.5 421.1 249Q425.9 246.5 429.6 242.8Q433.3 239.1 435.1 234.8L459.2 173.7L441.2 173.7L430.2 205.5L418.3 171.7L401.7 176.5"/>
+    <clipPath id="nameclip">
+      <use href="#n1"/>
+      <use href="#n2"/>
+    </clipPath>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .name { fill: var(--ink); }
+    .tag { font: 600 24px Catamaran, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: 3.8px; fill: var(--muted); }
+    .gh { fill: none; stroke: var(--hair); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .tr { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .solid { fill: url(#g); }
+    .ring { fill: none; stroke: url(#g); stroke-width: 5; }
+    .nd, .pg { transform-box: fill-box; transform-origin: center; }
+    .pg { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .sg { fill: none; stroke: var(--signal); stroke-width: 11; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    .shine { fill: url(#shine); opacity: 0; }
+    /* On a phone the image is small: enlarge the caption so it stays readable. */
+    @media (max-width: 480px) { .tag { transform: scale(1.36); transform-origin: 6px 292px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+      .tagfade { animation: fade .8s ease-out .45s both; }
+      .tr, .gh { stroke-dasharray: 1; }
+      .gh0 { animation: draw 1.6s cubic-bezier(.55,.06,.2,1) 0.1s both; }
+      .gh1 { animation: draw 1.6s cubic-bezier(.55,.06,.2,1) 0.3s both; }
+      .gh2 { animation: draw 1.6s cubic-bezier(.55,.06,.2,1) 0.5s both; }
+      .gh3 { animation: draw 1.6s cubic-bezier(.55,.06,.2,1) 0.6s both; }
+      .tr0 { animation: draw 1.5s cubic-bezier(.55,.06,.2,1) 0.25s both; }
+      .nd0 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.6s both; }
+      .tr1 { animation: draw 0.9s cubic-bezier(.55,.06,.2,1) 0.75s both; }
+      .nd1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.5s both; }
+      .tr2 { animation: draw 0.9s cubic-bezier(.55,.06,.2,1) 0.95s both; }
+      .nd2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.7s both; }
+      .tr3 { animation: draw 0.9s cubic-bezier(.55,.06,.2,1) 1.15s both; }
+      .nd3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.9s both; }
+      .tr4 { animation: draw 0.6s cubic-bezier(.55,.06,.2,1) 1.35s both; }
+      .nd4 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.8s both; }
+      .tr5 { animation: draw 0.7s cubic-bezier(.55,.06,.2,1) 0.5s both; }
+      .nd5 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.1s both; }
+      .tr6 { animation: draw 1s cubic-bezier(.55,.06,.2,1) 0.6s both; }
+      .nd6 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.5s both; }
+      .sg0 { animation: travel 12s linear 3.2s infinite; }
+      .pg0 { animation: ping 12s ease-out 3.2s infinite; }
+      .sg1 { animation: travel 12s linear 5.6s infinite; }
+      .pg1 { animation: ping 12s ease-out 5.6s infinite; }
+      .sg2 { animation: travel 12s linear 7.4s infinite; }
+      .pg2 { animation: ping 12s ease-out 7.4s infinite; }
+      .sg3 { animation: travel 12s linear 9.6s infinite; }
+      .pg3 { animation: ping 12s ease-out 9.6s infinite; }
+      .sg4 { animation: travel 12s linear 12.2s infinite; }
+      .pg4 { animation: ping 12s ease-out 12.2s infinite; }
+      .shine { animation: sweep 10s ease-in-out 2.4s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 1.5% { opacity: 1; } 17% { opacity: 1; } 19%, 100% { stroke-dashoffset: -.985; opacity: 0; } }
+      @keyframes ping { 0%, 17.5% { transform: scale(1); opacity: 0; } 18.5% { transform: scale(1); opacity: .7; } 30%, 100% { transform: scale(2.9); opacity: 0; } }
+      @keyframes sweep { 0% { transform: translateX(0); opacity: 0; } 3% { opacity: 1; } 33% { opacity: 1; } 36%, 100% { transform: translateX(1180px); opacity: 0; } }
+    }
+  </style>
+  <g class="name">
+    <use href="#n1"/>
+    <use href="#n2"/>
+  </g>
+  <!-- A band of the brand gradient sweeps across the lettering. -->
+  <g clip-path="url(#nameclip)"><g transform="skewX(-18)"><rect class="shine" x="-380" y="0" width="380" height="270"/></g></g>
+  <!-- EDIT: caption (plain text, safe to change by hand) -->
+  <g class="tagfade"><text class="tag" x="6" y="292">FOUNDER &amp; DIRECTOR &#160;&#183;&#160; PROGRESSIVE ROBOT</text></g>
+  <g>
+    <path class="gh gh0" pathLength="1" d="M1212 24 L1010 24 L986 48 L900 48"/>
+    <path class="gh gh1" pathLength="1" d="M1212 118 L1164 118"/>
+    <path class="gh gh2" pathLength="1" d="M1212 222 L1150 222 L1118 254"/>
+    <path class="gh gh3" pathLength="1" d="M1212 318 L960 318 L938 296"/>
+    <path class="tr tr0" pathLength="1" d="M1212 176 L716 176"/>
+    <circle class="nd solid nd0" cx="716" cy="176" r="10"/>
+    <path class="tr tr1" pathLength="1" d="M1128 176 L1068 116 L964 116"/>
+    <circle class="nd solid nd1" cx="964" cy="116" r="8"/>
+    <path class="tr tr2" pathLength="1" d="M1040 176 L988 228 L901.5 228"/>
+    <circle class="nd ring nd2" cx="896" cy="228" r="5.5"/>
+    <path class="tr tr3" pathLength="1" d="M936 176 L856 96 L795.5 96"/>
+    <circle class="nd ring nd3" cx="790" cy="96" r="5.5"/>
+    <path class="tr tr4" pathLength="1" d="M850 176 L806 220"/>
+    <circle class="nd solid nd4" cx="806" cy="220" r="8"/>
+    <path class="tr tr5" pathLength="1" d="M1212 62 L1137.5 62"/>
+    <circle class="nd ring nd5" cx="1132" cy="62" r="5.5"/>
+    <path class="tr tr6" pathLength="1" d="M1212 268 L1100 268 L1066 302 L1004 302"/>
+    <circle class="nd solid nd6" cx="1004" cy="302" r="8"/>
+    <circle class="pg pg0" cx="716" cy="176" r="12"/>
+    <path class="sg sg0" pathLength="1" d="M1212 176 L716 176"/>
+    <circle class="pg pg1" cx="964" cy="116" r="10"/>
+    <path class="sg sg1" pathLength="1" d="M1212 176 L1128 176 L1068 116 L964 116"/>
+    <circle class="pg pg2" cx="1004" cy="302" r="10"/>
+    <path class="sg sg2" pathLength="1" d="M1212 268 L1100 268 L1066 302 L1004 302"/>
+    <circle class="pg pg3" cx="790" cy="96" r="10"/>
+    <path class="sg sg3" pathLength="1" d="M1212 176 L936 176 L856 96 L790 96"/>
+    <circle class="pg pg4" cx="896" cy="228" r="10"/>
+    <path class="sg sg4" pathLength="1" d="M1212 176 L1040 176 L988 228 L896 228"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">03 / Now: LLM training and development</title>
+  <desc id="d">Deep into both. Beside the text, a small training chart: a curve falls steeply, flattens out and ends in a round node.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="155">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .title { font: 700 50px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 31px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .live { fill: url(#g); }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .live, .ping { transform-box: fill-box; transform-origin: center; }
+    /* Glyph: a training curve. The node is a one-dot dash on a copy of the curve, so it can ride the drawn end. */
+    .axes { fill: none; stroke: var(--hair); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .curve, .node, .hit { fill: none; stroke: url(#g); stroke-linecap: round; }
+    .curve { stroke-width: 6; }
+    .node { stroke-width: 18; stroke-dasharray: .0001 2.9999; stroke-dashoffset: 2.003; transform-origin: 24px 30px; }
+    .hit { stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
+    /* On a phone the row is small: enlarge the secondary text so it stays readable. */
+    @media (max-width: 480px) { .label { font-size: 27px; } .line { font-size: 38px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .ping { animation: ping 2.6s ease-out 1.2s infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
+      /* ---- glyph: axes draw on once; then, every 7 s, the curve traces, holds, fades and redraws ---- */
+      .axes { stroke-dasharray: 1; animation: draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .plot { animation: cycle 7s linear infinite; }
+      .curve { stroke-dasharray: 1 2; animation: trace 7s linear infinite; }
+      .node { animation: ride 7s linear infinite, pop 7s linear infinite; }
+      .hit { animation: hit 7s linear infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      /* Same timing for both, so the node stays on the drawn end: the curve shows 0..p while the node sits at p.
+         The easing is fitted so the tip advances at a steady horizontal speed, the way a live chart plots. */
+      @keyframes trace { 0%, 5% { stroke-dashoffset: .997; animation-timing-function: cubic-bezier(.1,.4,.5,.75); } 60%, 100% { stroke-dashoffset: .003; } }
+      @keyframes ride { 0%, 5% { stroke-dashoffset: 2.997; animation-timing-function: cubic-bezier(.1,.4,.5,.75); } 60%, 100% { stroke-dashoffset: 2.003; } }
+      @keyframes pop { 0% { transform: scale(0); animation-timing-function: cubic-bezier(.3,1.5,.5,1); } 6%, 100% { transform: scale(1); } }
+      @keyframes cycle { 0% { opacity: 0; } 3%, 85% { opacity: 1; } 92%, 100% { opacity: 0; } }
+      @keyframes hit { 0%, 59% { transform: scale(1); opacity: 0; } 60% { transform: scale(1); opacity: .6; animation-timing-function: ease-out; } 75%, 100% { transform: scale(2.3); opacity: 0; } }
+    }
+  </style>
+  <g class="row">
+    <!-- Frameless row: no background, no border. -->
+    <g>
+      <!-- Glyph: training curve, inside x 6..146 and y 15..155. -->
+      <path class="axes" pathLength="1" d="M8 19 V150 H143"/>
+      <circle class="hit" cx="120" cy="126" r="9"/>
+      <g class="plot">
+        <path class="curve" pathLength="1" d="M24 30 C34 92 62 124 120 126"/>
+        <path class="node" pathLength="1" d="M24 30 C34 92 62 124 120 126"/>
+      </g>
+    </g>
+    <!-- EDIT: label -->
+    <text class="label" x="190" y="52">03 / NOW</text>
+    <!-- EDIT: title -->
+    <text class="title" x="188" y="104">LLM training and development</text>
+    <!-- EDIT: status line -->
+    <text class="line" x="190" y="146">Deep into both</text>
+    <!-- "Live" indicator: a steady node with a ring that pings outward. -->
+    <circle class="ping" cx="1172" cy="85" r="9"/>
+    <circle class="live" cx="1172" cy="85" r="9"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">Blockchain development</title>
+  <desc id="d">Blockchain development: smart contracts, tokens and Progressive Robot Coin. Three blocks step down in a linked chain and a signal runs along it, lighting each block in turn.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="155">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .title { font: 700 50px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 31px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .live { fill: url(#g); }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .live, .ping, .bk { transform-box: fill-box; transform-origin: center; }
+    .blk { fill: none; stroke: url(#g); stroke-width: 6; stroke-linejoin: round; }
+    .lk { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; }
+    .core { fill: url(#g); }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 9; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    /* On a phone the row is small: enlarge the secondary text so it stays readable. */
+    @media (max-width: 480px) { .label { font-size: 27px; } .line { font-size: 38px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .ping { animation: ping 2.6s ease-out 1.2s infinite; }
+      .bk1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .3s both; }
+      .bk2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .75s both; }
+      .bk3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.2s both; }
+      .lk { stroke-dasharray: 1; }
+      .lk1 { animation: draw .35s ease-out .6s both; }
+      .lk2 { animation: draw .35s ease-out 1.05s both; }
+      .c1 { animation: light1 6s ease-in-out 1.9s infinite; }
+      .c2 { animation: light2 6s ease-in-out 1.9s infinite; }
+      .c3 { animation: light3 6s ease-in-out 1.9s infinite; }
+      .sig { animation: travel 6s linear 1.9s infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 3% { opacity: 1; } 27% { opacity: 1; } 30%, 100% { stroke-dashoffset: -.99; opacity: 0; } }
+      @keyframes light1 { 0% { opacity: .3; } 4% { opacity: 1; } 45% { opacity: 1; } 60%, 100% { opacity: .3; } }
+      @keyframes light2 { 0%, 12% { opacity: .3; } 17% { opacity: 1; } 50% { opacity: 1; } 65%, 100% { opacity: .3; } }
+      @keyframes light3 { 0%, 25% { opacity: .3; } 30% { opacity: 1; } 55% { opacity: 1; } 70%, 100% { opacity: .3; } }
+    }
+  </style>
+  <g class="row">
+    <!-- Frameless row: no background, no border. -->
+    <g>
+      <!-- three blocks linked into a chain; a signal runs along it and lights each block in turn -->
+      <path class="lk lk1" pathLength="1" d="M45 59L52 67"/>
+      <path class="lk lk2" pathLength="1" d="M88 103L95 111"/>
+      <g class="bk bk1"><rect class="blk" x="10" y="24" width="34" height="34" rx="8"/><rect class="core c1" x="21" y="35" width="12" height="12" rx="3"/></g>
+      <g class="bk bk2"><rect class="blk" x="53" y="68" width="34" height="34" rx="8"/><rect class="core c2" x="64" y="79" width="12" height="12" rx="3"/></g>
+      <g class="bk bk3"><rect class="blk" x="96" y="112" width="34" height="34" rx="8"/><rect class="core c3" x="107" y="123" width="12" height="12" rx="3"/></g>
+      <path class="sig" pathLength="1" d="M27 41L113 129"/>
+    </g>
+    <!-- EDIT: label -->
+    <text class="label" x="190" y="52">05 / NOW</text>
+    <!-- EDIT: title -->
+    <text class="title" x="188" y="104">Blockchain development</text>
+    <!-- EDIT: status line -->
+    <text class="line" x="190" y="146">Smart contracts, tokens and Progressive Robot Coin</text>
+    <!-- "Live" indicator: a steady node with a ring that pings outward. -->
+    <circle class="ping" cx="1172" cy="85" r="9"/>
+    <circle class="live" cx="1172" cy="85" r="9"/>
+  </g>
+</svg>

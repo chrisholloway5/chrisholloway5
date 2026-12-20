@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">Now: Zen Cart</title>
+  <desc id="d">Contributing to the codebase. A git graph drawn as violet gradient traces: a branch forks off the main line, carries two commits and merges back, while a second branch is still open. A signal dot travels along the first branch and pings where it merges.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="155">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .title { font: 700 50px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 31px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .live { fill: url(#g); }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .live, .ping { transform-box: fill-box; transform-origin: center; }
+    /* Glyph: a git branch. Traces, commit nodes, a merge ping and a travelling signal. */
+    .tr, .ring { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .nd { fill: url(#g); }
+    .mp { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .nd, .ring, .mp { transform-box: fill-box; transform-origin: center; }
+    .sg { fill: none; stroke: var(--signal); stroke-width: 12; stroke-linecap: round; stroke-dasharray: .0001 1; opacity: 0; }
+    /* On a phone the row is small: enlarge the secondary text so it stays readable. */
+    @media (max-width: 480px) { .label { font-size: 27px; } .line { font-size: 38px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .ping { animation: ping 2.6s ease-out 1.2s infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
+      /* Entrance: the traces draw on and the commits pop as the line reaches them. */
+      .tr { stroke-dasharray: 1 2; }
+      .t0 { animation: draw .8s cubic-bezier(.55,.06,.2,1) .15s both; }
+      .t1 { animation: draw .85s cubic-bezier(.55,.06,.2,1) .35s both; }
+      .t2 { animation: draw .55s cubic-bezier(.55,.06,.2,1) .55s both; }
+      /* Loop (6 s): a signal leaves the first commit, runs the branch and merges; each commit blips as it passes,
+         the merge pings, and the tip of the open branch swells as that ring reaches it. */
+      .n0 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .08s both, bump 6s ease-in-out 1.7s infinite; }
+      .n1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .57s both, blip 6s ease-in-out 2.6s infinite; }
+      .n2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .68s both, blip 6s ease-in-out 3.3s infinite; }
+      .n3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .95s both, bump 6s ease-in-out 4.1s infinite; }
+      .n4 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1s both, swell 6s ease-in-out 5.35s infinite; }
+      .sg { animation: travel 6s linear 1.8s infinite; }
+      .mp { animation: merge 6s ease-out 4.28s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1.02; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes blip { 0% { transform: scale(1); } 3% { transform: scale(1.3); } 10%, 100% { transform: scale(1); } }
+      @keyframes bump { 0% { transform: scale(1); } 3% { transform: scale(1.2); } 11%, 100% { transform: scale(1); } }
+      @keyframes swell { 0% { transform: scale(1); } 10% { transform: scale(1.22); } 20%, 100% { transform: scale(1); } }
+      @keyframes travel { 0% { stroke-dashoffset: 0; opacity: 0; } 3% { stroke-dashoffset: 0; opacity: 1; } 44.5% { opacity: 1; } 48%, 100% { stroke-dashoffset: -1; opacity: 0; } }
+      @keyframes merge { 0% { transform: scale(1); opacity: .7; } 31%, 100% { transform: scale(2.5); opacity: 0; } }
+    }
+  </style>
+  <g class="row">
+    <!-- Frameless row: no background, no border. -->
+    <g>
+      <!-- Glyph (inside x 6..146, y 15..155): main line, a branch that forks and merges back, and a second open branch. -->
+      <circle class="mp" cx="120" cy="86" r="11"/>
+      <path class="tr t0" pathLength="1" d="M16 86 H143"/>
+      <path class="tr t1" pathLength="1" d="M16 86 L48 54 H88 L120 86"/>
+      <path class="tr t2" pathLength="1" d="M62 86 L92 116 H131"/>
+      <circle class="ring n4" cx="137.5" cy="116" r="5.5"/>
+      <circle class="nd n0" cx="16" cy="86" r="9.5"/>
+      <circle class="nd n1" cx="48" cy="54" r="8.5"/>
+      <circle class="nd n2" cx="88" cy="54" r="8.5"/>
+      <circle class="nd n3" cx="120" cy="86" r="11"/>
+      <path class="sg" pathLength="1" d="M16 86 L48 54 H88 L120 86 H143"/>
+    </g>
+    <!-- EDIT: label -->
+    <text class="label" x="190" y="52">01 / NOW</text>
+    <!-- EDIT: title -->
+    <text class="title" x="188" y="104">Zen Cart</text>
+    <!-- EDIT: status line -->
+    <text class="line" x="190" y="146">Contributing to the codebase</text>
+    <!-- "Live" indicator: a steady node with a ring that pings outward. -->
+    <circle class="ping" cx="1172" cy="85" r="9"/>
+    <circle class="live" cx="1172" cy="85" r="9"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="t d">
+  <title id="t">Live chat</title>
+  <desc id="d">Two overlapping chat bubbles that face opposite ways. They pop in turn, each with a line of text that writes itself, like a conversation.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <!-- Everything except the front bubble and a margin around it: hides the back bubble where the two overlap. -->
+    <clipPath id="k">
+      <path clip-rule="evenodd" d="M0 0H120V120H0ZM55 37H120V120H34V58A21 21 0 0 1 55 37Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .ln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .hair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .pop { transform-origin: 61px 51px; }
+    @media (prefers-reduced-motion: no-preference) {
+      /* Entrance, once: the two bubbles draw on. */
+      .bubble { stroke-dasharray: 1; animation: draw .8s cubic-bezier(.55,.06,.2,1) both; }
+      .front .bubble { animation-delay: .3s; }
+      .hair { animation: fade .4s ease-out .8s both; }
+      /* Loop (4s): the back bubble speaks, then the front bubble answers 2s later. */
+      .pop { animation: pop 4s ease-in-out 1.3s infinite both; }
+      .say { stroke-dasharray: 1; animation: say 4s cubic-bezier(.55,.06,.2,1) 1.3s infinite both; }
+      .front, .front .say { animation-delay: 3.3s; }
+      @keyframes draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes pop {
+        0% { transform: scale(1); animation-timing-function: ease-out; }
+        3% { transform: scale(.93); }
+        11% { transform: scale(1.06); }
+        19%, 100% { transform: scale(1); }
+      }
+      @keyframes say {
+        0%, 3% { stroke-dashoffset: 1; opacity: 0; }
+        3.5% { stroke-dashoffset: 1; opacity: 1; }
+        22%, 40% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        50%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+    }
+  </style>
+  <!-- Back bubble, tail to the left. -->
+  <g clip-path="url(#k)">
+    <g class="pop back">
+      <path class="ln bubble" pathLength="1" d="M44 10H67A12 12 0 0 1 79 22V44A12 12 0 0 1 67 56H23L9 70V22A12 12 0 0 1 21 10Z"/>
+      <path class="hair" d="M23 27H57"/>
+      <path class="ink say" pathLength="1" d="M23 27H57"/>
+    </g>
+  </g>
+  <!-- Front bubble, tail to the right. -->
+  <g class="pop front">
+    <path class="ln bubble" pathLength="1" d="M77 46H99A12 12 0 0 1 111 58V106L97 92H55A12 12 0 0 1 43 80V58A12 12 0 0 1 55 46Z"/>
+    <path class="hair" d="M58 69H92"/>
+    <path class="ink say" pathLength="1" d="M58 69H92"/>
+  </g>
+</svg>

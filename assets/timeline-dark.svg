@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">Career timeline, 2006 to now</title>
+  <desc id="d">Five milestones on one circuit trace: 2006 databases, 2008 hosting, 2012 e-commerce, 2019 consulting, 2024 Progressive Robot. The trace carries on to an open ring labelled Now.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="1196" y2="0">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0">
+      <stop class="t0" offset="0"/>
+      <stop class="t1" offset="1"/>
+    </linearGradient>
+    <!-- Keeps the trace and the signal out of the gap inside the 2024 double ring, and right of the first node. -->
+    <clipPath id="c">
+      <path clip-rule="evenodd" d="M14 0H1200V170H14Z M997.5 80A17.5 17.5 0 1 0 962.5 80A17.5 17.5 0 1 0 997.5 80Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .t0 { stop-color: var(--signal); stop-opacity: 0; } .t1 { stop-color: var(--signal); stop-opacity: .9; }
+    .tr { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; }
+    .nd { fill: url(#g); }
+    .rg { fill: none; stroke: url(#g); stroke-width: 5; }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .nd, .rg, .ping { transform-box: fill-box; transform-origin: center; }
+    .m0 .nd { transform-origin: left center; } /* the first node grows away from the page edge, never across it */
+    .yr { font: 700 36px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: -1px; fill: var(--ink); }
+    .cap, .now { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .now { text-anchor: end; }
+    .sig { opacity: 0; }
+    .bd { fill: var(--signal); }
+    .tl { fill: url(#tg); }
+    /* On a phone the image is small: drop the captions, enlarge the years and let them alternate above and below the trace. */
+    @media (max-width: 480px) {
+      .cap { display: none; }
+      .all { transform: translateY(8px); }
+      .yr { font-size: 58px; letter-spacing: -1.5px; }
+      .lo { transform: translateY(95px); }
+      .now { font-size: 32px; transform: translateY(76px); }
+      .cm { transform: scale(1.5); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      /* --d: when the drawing line reaches the node (entrance). --p: when the looping signal reaches it. */
+      .m0 { --d: .05s; --p: 0s; }
+      .m1 { --d: .41s; --p: .54s; }
+      .m2 { --d: .58s; --p: 1.74s; }
+      .m3 { --d: .75s; --p: 3.84s; }
+      .m4 { --d: .93s; --p: 5.29s; }
+      .m5 { --d: 1.3s; --p: 6.6s; }
+      .tr { stroke-dasharray: 1; animation: draw 1.5s cubic-bezier(.55,.06,.2,1) .1s both; }
+      .rg { animation: pop .5s cubic-bezier(.3,1.5,.5,1) var(--d) both; }
+      .nd { animation: pop .5s cubic-bezier(.3,1.5,.5,1) var(--d) both, bump 9s ease-out calc(2.4s + var(--p)) infinite; }
+      .rg + .nd { animation-delay: calc(var(--d) + .1s), calc(2.4s + var(--p)); }
+      .up { animation: rise .6s cubic-bezier(.2,.7,.2,1) calc(var(--d) + .04s) both; }
+      .up + .up { animation-delay: calc(var(--d) + .16s); }
+      .ping { animation: ping 9s linear calc(2.4s + var(--p)) infinite; }
+      .m4 .ping { animation-name: ping-big; }
+      .sig { animation: run 9s linear 2.4s infinite; }
+      .tl { animation: stretch 9s linear 2.4s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes bump { 0% { transform: scale(1); } 2% { transform: scale(1.34); } 7%, 100% { transform: scale(1); } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .85; } 5% { transform: scale(1.85); opacity: .45; } 13%, 100% { transform: scale(2.3); opacity: 0; } }
+      @keyframes ping-big { 0% { transform: scale(1); opacity: .85; } 5% { transform: scale(1.5); opacity: .45; } 13%, 100% { transform: scale(1.75); opacity: 0; } }
+      /* The signal leaves 2006 at 0%, runs at a steady speed to 2024 (60%), glides into the NOW ring (75%), rests, fades. */
+      @keyframes run { 0% { transform: translateX(0); opacity: 0; } 1.5% { opacity: 1; } 60% { transform: translateX(966px); animation-timing-function: cubic-bezier(.4,.5,.7,1); } 75% { transform: translateX(1158.5px); } 82% { opacity: 1; } 88%, 100% { transform: translateX(1158.5px); opacity: 0; } }
+      /* Its tail is as long as it is fast: it grows out of the first node and shortens as the signal slows. */
+      @keyframes stretch { 0% { transform: scaleX(0); } 6.8%, 60% { transform: scaleX(1); } 75%, 100% { transform: scaleX(0); } }
+    }
+  </style>
+  <!-- Frameless: no background, no border. Nodes sit in proportion to time: x = 14 + 966 * (year - 2006) / 18. -->
+  <g class="all">
+    <g clip-path="url(#c)">
+      <path class="tr" pathLength="1" d="M14 80H1164.5"/>
+      <!-- The signal: a bead with a tapering tail, carried along the trace. -->
+      <g transform="translate(14 80)">
+        <g class="sig">
+          <g class="cm">
+            <path class="tl" d="M0 -6L-110 -.4V.4L0 6Z"/>
+            <circle class="bd" r="6"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="m0">
+      <circle class="nd" cx="14" cy="80" r="10"/>
+      <!-- EDIT: year -->
+      <g class="up"><text class="yr" x="3" y="50">2006</text></g>
+      <!-- EDIT: caption -->
+      <g class="up"><text class="cap" x="3" y="125">DATABASES</text></g>
+    </g>
+    <g class="m1">
+      <circle class="ping" cx="121.3" cy="80" r="10"/>
+      <circle class="nd" cx="121.3" cy="80" r="10"/>
+      <!-- EDIT: year -->
+      <g class="up"><text class="yr lo" x="110.3" y="50">2008</text></g>
+      <!-- EDIT: caption (one line lower, so it clears its neighbour) -->
+      <g class="up"><text class="cap" x="110.3" y="151">HOSTING</text></g>
+    </g>
+    <g class="m2">
+      <circle class="ping" cx="336" cy="80" r="10"/>
+      <circle class="nd" cx="336" cy="80" r="10"/>
+      <!-- EDIT: year -->
+      <g class="up"><text class="yr" x="325" y="50">2012</text></g>
+      <!-- EDIT: caption -->
+      <g class="up"><text class="cap" x="325" y="125">E-COMMERCE</text></g>
+    </g>
+    <g class="m3">
+      <circle class="ping" cx="711.7" cy="80" r="10"/>
+      <circle class="nd" cx="711.7" cy="80" r="10"/>
+      <!-- EDIT: year -->
+      <g class="up"><text class="yr lo" x="700.7" y="50">2019</text></g>
+      <!-- EDIT: caption -->
+      <g class="up"><text class="cap" x="700.7" y="125">CONSULTING</text></g>
+    </g>
+    <!-- 2024, the present company: a double ring. -->
+    <g class="m4">
+      <circle class="ping" cx="980" cy="80" r="20"/>
+      <circle class="rg" cx="980" cy="80" r="17.5"/>
+      <circle class="nd" cx="980" cy="80" r="10"/>
+      <!-- EDIT: year -->
+      <g class="up"><text class="yr" x="959" y="50">2024</text></g>
+      <!-- EDIT: caption (two lines) -->
+      <g class="up"><text class="cap" x="959" y="125">PROGRESSIVE<tspan x="959" dy="26">ROBOT</tspan></text></g>
+    </g>
+    <!-- The trace carries on to an open ring: now. -->
+    <g class="m5">
+      <circle class="ping" cx="1172.5" cy="80" r="10"/>
+      <circle class="rg" cx="1172.5" cy="80" r="7.5"/>
+      <!-- EDIT: end label -->
+      <g class="up"><text class="now" x="1200" y="50">NOW</text></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-labelledby="t d">
+  <title id="t">The progression of servers</title>
+  <desc id="d">Five stations on one circuit trace: a single on-premises server, a hosting rack, the cloud, containers, and a GPU chip. A signal travels along the trace and each station pings as it passes.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .cap { text-anchor: middle; }
+    .trace { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; }
+    .ln { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke-width: 4; stroke-opacity: .55; }
+    .stub { fill: none; stroke: var(--hair); stroke-width: 3; stroke-linecap: round; }
+    .node, .led, .core { fill: url(#g); }
+    .pg { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .node, .pg, .led, .bob { transform-box: fill-box; transform-origin: center; }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 11; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    /* On a phone the strip is small: enlarge the captions so they stay readable. */
+    @media (max-width: 480px) { .label { font-size: 28px; letter-spacing: 2px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.55,.06,.2,1) .2s both; }
+      .st0 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.25s both; }
+      .nd0 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.39s both; }
+      .st1 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.47s both; }
+      .nd1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.69s both; }
+      .st2 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.69s both; }
+      .nd2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.00s both; }
+      .st3 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.91s both; }
+      .nd3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.31s both; }
+      .st4 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 1.13s both; }
+      .nd4 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.61s both; }
+      .sig { animation: travel 9s linear 1.9s infinite; }
+      .pg0 { animation: ping0 9s ease-out 1.9s infinite; }
+      .pg1 { animation: ping1 9s ease-out 1.9s infinite; }
+      .pg2 { animation: ping2 9s ease-out 1.9s infinite; }
+      .pg3 { animation: ping3 9s ease-out 1.9s infinite; }
+      .pg4 { animation: ping4 9s ease-out 1.9s infinite; }
+      .led-a { animation: glow 2.6s ease-in-out infinite; }
+      .led-r0 { animation: glow 2.1s ease-in-out 0s infinite; }
+      .led-r1 { animation: glow 2.1s ease-in-out .7s infinite; }
+      .led-r2 { animation: glow 2.1s ease-in-out 1.4s infinite; }
+      .led-c { animation: breathe 3.2s ease-in-out infinite; }
+      .bob { animation: bob 3.6s ease-in-out infinite; }
+      .core0 { animation: glow 2.4s ease-in-out 0s infinite; }
+      .core1 { animation: glow 2.4s ease-in-out .6s infinite; }
+      .core2 { animation: glow 2.4s ease-in-out 1.2s infinite; }
+      .core3 { animation: glow 2.4s ease-in-out 1.8s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 1.5% { opacity: 1; } 55% { opacity: 1; } 57.78%, 100% { stroke-dashoffset: -.995; opacity: 0; } }
+      @keyframes ping0 { 0%, 5.23% { transform: scale(1); opacity: 0; } 6.35% { transform: scale(1); opacity: .75; } 19.12%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping1 { 0%, 17.06% { transform: scale(1); opacity: 0; } 18.17% { transform: scale(1); opacity: .75; } 30.95%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping2 { 0%, 28.89% { transform: scale(1); opacity: 0; } 30% { transform: scale(1); opacity: .75; } 42.78%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping3 { 0%, 40.72% { transform: scale(1); opacity: 0; } 41.83% { transform: scale(1); opacity: .75; } 54.6%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping4 { 0%, 52.54% { transform: scale(1); opacity: 0; } 53.65% { transform: scale(1); opacity: .75; } 66.43%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes glow { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+      @keyframes breathe { 0%, 100% { transform: scale(.8); opacity: .5; } 50% { transform: scale(1.25); opacity: 1; } }
+      @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    }
+  </style>
+  <!-- EDIT: heading -->
+  <text class="label" x="4" y="22">SINCE WINDOWS 2000 (NT 5.0)</text>
+  <path class="trace" pathLength="1" d="M7 140 L1193 140"/>
+  <g class="st0">
+    <path class="stub" d="M112 128 V118"/>
+    <g>
+      <rect class="ln" x="89" y="34" width="46" height="78" rx="7"/>
+      <path class="ln" d="M101 52 H123 M101 66 H123"/>
+      <circle class="led led-a" cx="112" cy="94" r="5"/>
+    </g>
+    <text class="label cap" x="112" y="182">ON-PREMISES</text>
+  </g>
+  <circle class="pg pg0" cx="112" cy="140" r="9"/>
+  <circle class="node nd0" cx="112" cy="140" r="9"/>
+  <g class="st1">
+    <path class="stub" d="M356 128 V118"/>
+    <g>
+      <rect class="ln" x="316" y="38" width="80" height="19" rx="5"/>
+      <circle class="led led-r0" cx="328" cy="47.5" r="4"/>
+      <path class="ln thin" d="M350 47.5 H384"/>
+      <rect class="ln" x="316" y="63" width="80" height="19" rx="5"/>
+      <circle class="led led-r1" cx="328" cy="72.5" r="4"/>
+      <path class="ln thin" d="M350 72.5 H384"/>
+      <rect class="ln" x="316" y="88" width="80" height="19" rx="5"/>
+      <circle class="led led-r2" cx="328" cy="97.5" r="4"/>
+      <path class="ln thin" d="M350 97.5 H384"/>
+    </g>
+    <text class="label cap" x="356" y="182">HOSTING</text>
+  </g>
+  <circle class="pg pg1" cx="356" cy="140" r="9"/>
+  <circle class="node nd1" cx="356" cy="140" r="9"/>
+  <g class="st2">
+    <path class="stub" d="M600 128 V118"/>
+    <g>
+      <path class="ln" d="M570 104 a19 19 0 0 1 2 -38 a25 25 0 0 1 47 -7 a22 22 0 0 1 11 45 z"/>
+      <circle class="led led-c" cx="600" cy="84" r="6"/>
+    </g>
+    <text class="label cap" x="600" y="182">CLOUD</text>
+  </g>
+  <circle class="pg pg2" cx="600" cy="140" r="9"/>
+  <circle class="node nd2" cx="600" cy="140" r="9"/>
+  <g class="st3">
+    <path class="stub" d="M844 128 V118"/>
+    <g>
+      <g><rect class="ln" x="803" y="80" width="38" height="30" rx="5"/><path class="ln thin" d="M816 87 V103 M828 87 V103"/></g>
+      <g><rect class="ln" x="847" y="80" width="38" height="30" rx="5"/><path class="ln thin" d="M860 87 V103 M872 87 V103"/></g>
+      <g class="bob"><rect class="ln" x="825" y="44" width="38" height="30" rx="5"/><path class="ln thin" d="M838 51 V67 M850 51 V67"/></g>
+    </g>
+    <text class="label cap" x="844" y="182">CONTAINERS</text>
+  </g>
+  <circle class="pg pg3" cx="844" cy="140" r="9"/>
+  <circle class="node nd3" cx="844" cy="140" r="9"/>
+  <g class="st4">
+    <path class="stub" d="M1088 128 V118"/>
+    <g>
+      <rect class="ln" x="1060" y="48" width="56" height="56" rx="9"/>
+      <path class="ln thin" d="M1072 48 v-9 M1060 60 h-9 M1088 48 v-9 M1060 76 h-9 M1104 48 v-9 M1060 92 h-9 M1072 104 v9 M1116 60 h9 M1088 104 v9 M1116 76 h9 M1104 104 v9 M1116 92 h9"/>
+      <rect class="core core0" x="1072" y="60" width="14" height="14" rx="3"/><rect class="core core1" x="1090" y="60" width="14" height="14" rx="3"/><rect class="core core2" x="1090" y="78" width="14" height="14" rx="3"/><rect class="core core3" x="1072" y="78" width="14" height="14" rx="3"/>
+    </g>
+    <text class="label cap" x="1088" y="182">GPU</text>
+  </g>
+  <circle class="pg pg4" cx="1088" cy="140" r="9"/>
+  <circle class="node nd4" cx="1088" cy="140" r="9"/>
+  <path class="sig" pathLength="1" d="M7 140 L1193 140"/>
+</svg>

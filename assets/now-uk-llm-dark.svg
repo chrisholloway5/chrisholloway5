@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">Now: A UK-based LLM</title>
+  <desc id="d">Release in progress. A circular track with a violet gradient arc sweeping around it behind a small node, and an upward arrow in the centre.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="155">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <!-- Runs along the arc from its tail (transparent) to its leading end. -->
+    <linearGradient id="ga" gradientUnits="userSpaceOnUse" x1="39.23" y1="121.77" x2="76" y2="33">
+      <stop class="sb" offset="0" stop-opacity="0"/>
+      <stop class="sb" offset=".45"/>
+      <stop class="sa" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .title { font: 700 50px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 31px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .live { fill: url(#g); }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .live, .ping { transform-box: fill-box; transform-origin: center; }
+    /* Glyph: a release ring. A hairline track, a gradient arc led by a node, and an upward arrow. */
+    .trk, .arc, .tr { fill: none; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .trk { stroke: var(--hair); }
+    .arc { stroke: url(#ga); }
+    .tr { stroke: url(#g); }
+    .nd { fill: url(#g); transform-box: fill-box; transform-origin: center; }
+    .sweep, .lead { transform-origin: 76px 85px; }
+    /* On a phone the row is small: enlarge the secondary text so it stays readable. */
+    @media (max-width: 480px) { .label { font-size: 27px; } .line { font-size: 38px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .ping { animation: ping 2.6s ease-out 1.2s infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
+      /* Entrance: the track draws on, then the node pulls the arc out behind it and the arrow rises in. */
+      .trk, .arc { stroke-dasharray: 1 2; }
+      .trk { animation: draw .8s cubic-bezier(.55,.06,.2,1) .15s both; }
+      .arc { animation: draw .9s cubic-bezier(.55,.06,.2,1) .5s both; }
+      .lead { animation: lead .9s cubic-bezier(.55,.06,.2,1) .5s both; }
+      .arrow { animation: rise .6s cubic-bezier(.2,.7,.2,1) .5s both; }
+      /* Loop (6 s): the arc sweeps steadily round the track; each time its node passes the top the arrow lifts and settles. */
+      .sweep { animation: spin 6s linear .5s infinite; }
+      .nd { animation: pop .45s cubic-bezier(.3,1.5,.5,1) .45s both, blip 6s ease-in-out 6.44s infinite; }
+      .lift { animation: lift 6s ease-in-out .5s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1.02; } to { stroke-dashoffset: 0; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes lead { from { transform: rotate(-135deg); } to { transform: rotate(0deg); } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes blip { 0% { transform: scale(1); } 3% { transform: scale(1.3); } 10%, 100% { transform: scale(1); } }
+      @keyframes lift { 0% { transform: translateY(0); } 13% { transform: translateY(-9px); } 38% { transform: translateY(1.5px); } 50%, 100% { transform: translateY(0); } }
+    }
+  </style>
+  <g class="row">
+    <!-- Frameless row: no background, no border. -->
+    <g>
+      <!-- Glyph (inside x 6..146, y 15..155): ring centred on 76,85 with radius 52. -->
+      <path class="trk" pathLength="1" d="M76 33 A52 52 0 0 1 76 137 A52 52 0 0 1 76 33"/>
+      <g class="sweep">
+        <path class="arc" pathLength="1" d="M39.23 121.77 A52 52 0 0 1 76 33"/>
+        <g class="lead"><circle class="nd" cx="76" cy="33" r="8.5"/></g>
+      </g>
+      <g class="lift"><path class="tr arrow" d="M76 110 V62 M59 79 L76 62 L93 79"/></g>
+    </g>
+    <!-- EDIT: label -->
+    <text class="label" x="190" y="52">02 / NOW</text>
+    <!-- EDIT: title -->
+    <text class="title" x="188" y="104">A UK-based LLM</text>
+    <!-- EDIT: status line -->
+    <text class="line" x="190" y="146">Release in progress</text>
+    <!-- "Live" indicator: a steady node with a ring that pings outward. -->
+    <circle class="ping" cx="1172" cy="85" r="9"/>
+    <circle class="live" cx="1172" cy="85" r="9"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .ln { fill: none; stroke: url(#g); stroke-width: 3; stroke-linecap: round; }
+    .solid { fill: url(#g); }
+    .ring { fill: none; stroke: url(#g); stroke-width: 3; }
+    .pg { fill: none; stroke: url(#g); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+    .sg { fill: none; stroke: var(--signal); stroke-width: 8; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ln { stroke-dasharray: 1; animation: draw 1.4s cubic-bezier(.55,.06,.2,1) both; }
+      .sg { animation: travel 8s linear 1.8s infinite; }
+      .pg { animation: ping 8s ease-out 1.8s infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 2% { opacity: 1; } 34% { opacity: 1; } 37%, 100% { stroke-dashoffset: -.99; opacity: 0; } }
+      @keyframes ping { 0%, 35% { transform: scale(1); opacity: 0; } 37% { transform: scale(1); opacity: .7; } 52%, 100% { transform: scale(2.6); opacity: 0; } }
+    }
+  </style>
+  <path class="ln" pathLength="1" d="M12 14 L1186.5 14"/>
+  <circle class="solid" cx="6" cy="14" r="6"/>
+  <circle class="pg" cx="1194" cy="14" r="6"/>
+  <circle class="ring" cx="1194" cy="14" r="4.5"/>
+  <path class="sg" pathLength="1" d="M12 14 L1186.5 14"/>
+</svg>

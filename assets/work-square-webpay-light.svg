@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="t d">
+  <title id="t">Card payment</title>
+  <desc id="d">A payment card with a stripe. The card details fill in, then a tick draws itself in a round badge on the corner of the card.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <!-- Everything except a circle around the badge: leaves a clean gap between the card and the badge. -->
+    <clipPath id="k">
+      <path clip-rule="evenodd" d="M0 0H120V120H0ZM118 84A25 25 0 1 1 68 84A25 25 0 1 1 118 84Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .ln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .hair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .stripe { stroke-linecap: butt; }
+    .badge { fill: url(#g); }
+    .tick { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ping { fill: none; stroke: url(#g); stroke-width: 6; opacity: 0; }
+    .badge, .ping, .pop { transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      /* Entrance, once: the card and its stripe draw on, the badge pops. */
+      .card { stroke-dasharray: 1; animation: draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .stripe { stroke-dasharray: 1; animation: draw .5s cubic-bezier(.55,.06,.2,1) .55s both; }
+      .hair { animation: fade .4s ease-out .7s both; }
+      .pop { animation: pop .5s cubic-bezier(.3,1.5,.5,1) .2s both; }
+      /* Loop (4.8s): details fill in, the badge approves with a tick and a ping, hold, reset. */
+      .num { stroke-dasharray: 1; animation: num 4.8s cubic-bezier(.55,.06,.2,1) 1.2s infinite both; }
+      .badge { animation: bump 4.8s ease-in-out 1.2s infinite both; }
+      .tick { stroke-dasharray: 1; animation: tick 4.8s cubic-bezier(.55,.06,.2,1) 1.2s infinite both; }
+      .ping { animation: ping 4.8s ease-out 1.2s infinite both; }
+      @keyframes draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes num {
+        0% { stroke-dashoffset: 1; opacity: 0; }
+        1% { stroke-dashoffset: 1; opacity: 1; }
+        15%, 70% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        83%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes bump {
+        0%, 16% { transform: scale(1); }
+        19% { transform: scale(.9); animation-timing-function: cubic-bezier(.3,1.5,.5,1); }
+        27%, 100% { transform: scale(1); }
+      }
+      @keyframes tick {
+        0%, 19% { stroke-dashoffset: 1; opacity: 0; }
+        19.5% { stroke-dashoffset: 1; opacity: 1; }
+        28%, 70% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        83%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes ping {
+        0%, 20% { transform: scale(1); opacity: 0; }
+        21% { transform: scale(1); opacity: .55; }
+        42%, 100% { transform: scale(1.4); opacity: 0; }
+      }
+    }
+  </style>
+  <g clip-path="url(#k)">
+    <path class="ink stripe" pathLength="1" d="M10 38H100"/>
+    <path class="ln card" pathLength="1" d="M55 19H88A12 12 0 0 1 100 31V65A12 12 0 0 1 88 77H22A12 12 0 0 1 10 65V31A12 12 0 0 1 22 19Z"/>
+  </g>
+  <!-- Card details: a hairline track with an ink line that fills in over it. -->
+  <path class="hair" d="M24 60H46"/>
+  <path class="ink num" pathLength="1" d="M24 60H46"/>
+  <!-- Approval badge: a node that pings, with a tick that draws itself. -->
+  <circle class="ping" cx="93" cy="84" r="16"/>
+  <g class="pop">
+    <circle class="badge" cx="93" cy="84" r="19"/>
+    <path class="tick" pathLength="1" d="M84 84.5L90 90.5L102 78.5"/>
+  </g>
+</svg>

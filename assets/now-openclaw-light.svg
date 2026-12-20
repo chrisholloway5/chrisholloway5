@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="t d">
+  <title id="t">04 / Now: OpenClaw</title>
+  <desc id="d">Developing modules. Beside the text, four rounded squares in a two-by-two block, each with a round node at its centre, joined by short connector traces.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="155">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .title { font: 700 50px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 31px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .live { fill: url(#g); }
+    .ping { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .live, .ping { transform-box: fill-box; transform-origin: center; }
+    /* Glyph: four modules and the connector traces that join them. */
+    .box, .link { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .core { fill: url(#g); }
+    .mod { transform-box: fill-box; transform-origin: center; }
+    .set { transform-origin: 76px 85px; }
+    /* On a phone the row is small: enlarge the secondary text so it stays readable. */
+    @media (max-width: 480px) { .label { font-size: 27px; } .line { font-size: 38px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .ping { animation: ping 2.6s ease-out 1.2s infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes ping { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(2.8); opacity: 0; } }
+      /* ---- glyph, every 7 s: modules slide in and snap (clockwise), each link lights once both ends are joined,
+              a pulse runs round the set twice, then the set fades and it starts again ---- */
+      .set { animation: set 7s linear infinite; }
+      .m1 { animation: m1 7s linear infinite; }
+      .m2 { animation: m2 7s linear infinite; }
+      .m3 { animation: m3 7s linear infinite; }
+      .m4 { animation: m4 7s linear infinite; }
+      .link { stroke-dasharray: 1 2; }
+      .l1 { animation: l1 7s linear infinite; }
+      .l2 { animation: l2 7s linear infinite; }
+      .l3 { animation: l3 7s linear infinite; }
+      .l4 { animation: l4 7s linear infinite; }
+      @keyframes set { 0%, 88% { opacity: 1; transform: none; animation-timing-function: ease-in; } 94.5%, 100% { opacity: 0; transform: scale(.95); } }
+      @keyframes m1 {
+        0%, 2% { opacity: 0; transform: translate(-11px,-11px) scale(.84); animation-timing-function: cubic-bezier(.3,1.7,.5,1); }
+        11%, 38% { opacity: 1; transform: none; animation-timing-function: ease-out; }
+        42% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        47%, 63% { transform: none; animation-timing-function: ease-out; }
+        67% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        72%, 100% { opacity: 1; transform: none; }
+      }
+      @keyframes m2 {
+        0%, 7% { opacity: 0; transform: translate(11px,-11px) scale(.84); animation-timing-function: cubic-bezier(.3,1.7,.5,1); }
+        16%, 41.5% { opacity: 1; transform: none; animation-timing-function: ease-out; }
+        45.5% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        50.5%, 66.5% { transform: none; animation-timing-function: ease-out; }
+        70.5% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        75.5%, 100% { opacity: 1; transform: none; }
+      }
+      @keyframes m3 {
+        0%, 12% { opacity: 0; transform: translate(11px,11px) scale(.84); animation-timing-function: cubic-bezier(.3,1.7,.5,1); }
+        21%, 45% { opacity: 1; transform: none; animation-timing-function: ease-out; }
+        49% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        54%, 70% { transform: none; animation-timing-function: ease-out; }
+        74% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        79%, 100% { opacity: 1; transform: none; }
+      }
+      @keyframes m4 {
+        0%, 17% { opacity: 0; transform: translate(-11px,11px) scale(.84); animation-timing-function: cubic-bezier(.3,1.7,.5,1); }
+        26%, 48.5% { opacity: 1; transform: none; animation-timing-function: ease-out; }
+        52.5% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        57.5%, 73.5% { transform: none; animation-timing-function: ease-out; }
+        77.5% { transform: scale(1.09); animation-timing-function: ease-in-out; }
+        82.5%, 100% { opacity: 1; transform: none; }
+      }
+      @keyframes l1 { 0%, 14% { stroke-dashoffset: 1.5; } 14.5% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.55,.06,.2,1); } 18.5%, 100% { stroke-dashoffset: 0; } }
+      @keyframes l2 { 0%, 19% { stroke-dashoffset: 1.5; } 19.5% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.55,.06,.2,1); } 23.5%, 100% { stroke-dashoffset: 0; } }
+      @keyframes l3 { 0%, 24% { stroke-dashoffset: 1.5; } 24.5% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.55,.06,.2,1); } 28.5%, 100% { stroke-dashoffset: 0; } }
+      @keyframes l4 { 0%, 26% { stroke-dashoffset: 1.5; } 26.5% { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.55,.06,.2,1); } 30.5%, 100% { stroke-dashoffset: 0; } }
+    }
+  </style>
+  <g class="row">
+    <!-- Frameless row: no background, no border. -->
+    <g>
+      <!-- Glyph: modules, inside x 6..146 and y 15..155. Links first, so the module outlines sit over their ends. -->
+      <g class="set">
+        <path class="link l1" pathLength="1" d="M67 49 H85"/>
+        <path class="link l2" pathLength="1" d="M112 76 V94"/>
+        <path class="link l3" pathLength="1" d="M85 121 H67"/>
+        <path class="link l4" pathLength="1" d="M40 94 V76"/>
+        <g class="mod m1"><rect class="box" x="16" y="25" width="48" height="48" rx="11.5"/><circle class="core" cx="40" cy="49" r="7"/></g>
+        <g class="mod m2"><rect class="box" x="88" y="25" width="48" height="48" rx="11.5"/><circle class="core" cx="112" cy="49" r="7"/></g>
+        <g class="mod m3"><rect class="box" x="88" y="97" width="48" height="48" rx="11.5"/><circle class="core" cx="112" cy="121" r="7"/></g>
+        <g class="mod m4"><rect class="box" x="16" y="97" width="48" height="48" rx="11.5"/><circle class="core" cx="40" cy="121" r="7"/></g>
+      </g>
+    </g>
+    <!-- EDIT: label -->
+    <text class="label" x="190" y="52">04 / NOW</text>
+    <!-- EDIT: title -->
+    <text class="title" x="188" y="104">OpenClaw</text>
+    <!-- EDIT: status line -->
+    <text class="line" x="190" y="146">Developing modules</text>
+    <!-- "Live" indicator: a steady node with a ring that pings outward. -->
+    <circle class="ping" cx="1172" cy="85" r="9"/>
+    <circle class="live" cx="1172" cy="85" r="9"/>
+  </g>
+</svg>
