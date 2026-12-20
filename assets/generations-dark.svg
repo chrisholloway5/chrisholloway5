@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-labelledby="t d">
+  <title id="t">Every generation, still playing</title>
+  <desc id="d">One ball drawn five ways along a trace, the way each generation of games hardware drew it: chunky 8-bit pixels, finer dithered 16-bit pixels, a turning flat-shaded 32-bit polygon model, a smoothly shaded 64-bit sphere, and today's sphere with a glow and a moving light. A signal travels the trace; each station pings and its ball bounces as it passes, more smoothly each time.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <radialGradient id="shade" cx=".4" cy=".36" r=".72"><stop class="k0" offset=".45"/><stop class="k1" offset="1"/></radialGradient>
+    <radialGradient id="spec" cx=".35" cy=".3" r=".42"><stop class="s0" offset="0"/><stop class="s1" offset="1"/></radialGradient>
+    <radialGradient id="spec2" cx="0.371" cy="0.329" r="0.36"><stop class="s0" offset="0"/><stop class="s1" offset="1"/></radialGradient>
+    <radialGradient id="halo"><stop class="h0" offset=".6"/><stop class="h1" offset="1"/></radialGradient>
+    <clipPath id="clip"><circle cx="1088" cy="84" r="36"/></clipPath>
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; --hi: #ffffff; --lo: #1e0b52; --f1: .55; --f2: .3; --f3: .1; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .k0 { stop-color: var(--lo); stop-opacity: 0; } .k1 { stop-color: var(--lo); stop-opacity: .6; }
+    .s0 { stop-color: var(--hi); stop-opacity: .9; } .s1 { stop-color: var(--hi); stop-opacity: 0; }
+    .h0 { stop-color: var(--b); stop-opacity: .35; } .h1 { stop-color: var(--b); stop-opacity: 0; }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .cap { text-anchor: middle; }
+    .trace { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; }
+    .px, .ball, .node, .spark { fill: url(#g); }
+    .shade { fill: url(#shade); } .spec { fill: url(#spec); } .spec2 { fill: url(#spec2); } .halo { fill: url(#halo); } .clip { clip-path: url(#clip); }
+    .fc { fill: url(#g); stroke: url(#g); stroke-width: 4; stroke-linejoin: round; }
+    .f1 { fill-opacity: var(--f1); } .f2 { fill-opacity: var(--f2); } .f3 { fill-opacity: var(--f3); }
+    .fr { opacity: 0; } .fr0 { opacity: 1; }
+    .shd { fill: var(--hair); }
+    .glint { fill: var(--hi); }
+    .rim { fill: none; stroke: var(--hi); stroke-width: 2.5; stroke-linecap: round; stroke-opacity: .5; }
+    .pg { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .node, .pg, .shd, .halo, .spark { transform-box: fill-box; transform-origin: center; }
+    .sq { transform-origin: 1088px 120px; }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 11; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    /* On a phone the strip is small: enlarge the captions so they stay readable. */
+    @media (max-width: 480px) { .label { font-size: 28px; letter-spacing: 2px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.55,.06,.2,1) .2s both; }
+      .st0 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.25s both; }
+      .nd0 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.39s both; }
+      .st1 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.47s both; }
+      .nd1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.69s both; }
+      .st2 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.69s both; }
+      .nd2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.00s both; }
+      .st3 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.91s both; }
+      .nd3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.31s both; }
+      .st4 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 1.13s both; }
+      .nd4 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.61s both; }
+      .sig { animation: travel 9s linear 1.9s infinite; }
+      .pg0 { animation: ping0 9s ease-out 1.9s infinite; }
+      .pg1 { animation: ping1 9s ease-out 1.9s infinite; }
+      .pg2 { animation: ping2 9s ease-out 1.9s infinite; }
+      .pg3 { animation: ping3 9s ease-out 1.9s infinite; }
+      .pg4 { animation: ping4 9s ease-out 1.9s infinite; }
+      .hp0 { animation: hop 9s steps(3) 2.37s infinite; } .sh0 { animation: shd 9s steps(3) 2.37s infinite; }
+      .hp1 { animation: hop 9s steps(5) 3.44s infinite; } .sh1 { animation: shd 9s steps(5) 3.44s infinite; }
+      .hp2 { animation: hop 9s steps(8) 4.50s infinite; } .sh2 { animation: shd 9s steps(8) 4.50s infinite; }
+      .hp3 { animation: hop 9s steps(12) 5.56s infinite; } .sh3 { animation: shd 9s steps(12) 5.56s infinite; }
+      .hp4 { animation: hops 9s 6.63s infinite; } .sh4 { animation: shds 9s 6.63s infinite; }
+      .sq { animation: squash 9s 6.63s infinite; }
+      .fr { animation: spin 1.2s step-end infinite; }
+      .fr1 { animation-delay: -1s; } .fr2 { animation-delay: -0.8s; } .fr3 { animation-delay: -0.6s; } .fr4 { animation-delay: -0.4s; } .fr5 { animation-delay: -0.2s; }
+      .halo { animation: breathe 3.2s ease-in-out infinite; }
+      .orb { animation: orbit 6s ease-in-out infinite; }
+      .spark { animation: twinkle 3s ease-in-out infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 1.5% { opacity: 1; } 55% { opacity: 1; } 57.78%, 100% { stroke-dashoffset: -.995; opacity: 0; } }
+      @keyframes ping0 { 0%, 5.23% { transform: scale(1); opacity: 0; } 6.35% { transform: scale(1); opacity: .75; } 19.12%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping1 { 0%, 17.06% { transform: scale(1); opacity: 0; } 18.17% { transform: scale(1); opacity: .75; } 30.95%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping2 { 0%, 28.89% { transform: scale(1); opacity: 0; } 30% { transform: scale(1); opacity: .75; } 42.78%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping3 { 0%, 40.72% { transform: scale(1); opacity: 0; } 41.83% { transform: scale(1); opacity: .75; } 54.6%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping4 { 0%, 52.54% { transform: scale(1); opacity: 0; } 53.65% { transform: scale(1); opacity: .75; } 66.43%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes hop { 0% { transform: translateY(0); } 3.11% { transform: translateY(-16px); } 6.22%, 100% { transform: translateY(0); } }
+      @keyframes hops { 0% { transform: translateY(0); animation-timing-function: ease-out; } 3.11% { transform: translateY(-16px); animation-timing-function: ease-in; } 6.22%, 100% { transform: translateY(0); } }
+      @keyframes shd { 0% { transform: scale(1); opacity: 1; } 3.11% { transform: scale(.6); opacity: .45; } 6.22%, 100% { transform: scale(1); opacity: 1; } }
+      @keyframes shds { 0% { transform: scale(1); opacity: 1; animation-timing-function: ease-out; } 3.11% { transform: scale(.6); opacity: .45; animation-timing-function: ease-in; } 6.22%, 100% { transform: scale(1); opacity: 1; } }
+      @keyframes squash { 0%, 6.22% { transform: scale(1, 1); } 7.11% { transform: scale(1.12, .86); } 9.11%, 100% { transform: scale(1, 1); } }
+      @keyframes spin { 0% { opacity: 1; } 16.6666%, 100% { opacity: 0; } }
+      @keyframes breathe { 0%, 100% { transform: scale(.95); opacity: .85; } 50% { transform: scale(1.08); opacity: 1; } }
+      @keyframes orbit { 0%, 100% { transform: translate(-4px, -2px); } 25% { transform: translate(3px, -4px); } 50% { transform: translate(4px, 2px); } 75% { transform: translate(-3px, 3px); } }
+      @keyframes twinkle { 0%, 100% { transform: scale(.3) rotate(0deg); opacity: .3; } 50% { transform: scale(1) rotate(90deg); opacity: 1; } }
+    }
+  </style>
+  <!-- EDIT: heading -->
+  <text class="label" x="4" y="22">EVERY GENERATION, STILL PLAYING</text>
+  <path class="trace" pathLength="1" d="M7 142 L1193 142"/>
+  <g class="st0">
+    <path class="shd sh0" d="M89 125h10v4h-10zm12 0h10v4h-10zm12 0h10v4h-10zm12 0h10v4h-10z"/>
+    <g class="hp0">
+      <path class="px" d="M89 49h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm-48 12h10v10h-10zm12 0h10v10h-10zm24 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm-60 12h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm-60 12h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm-60 12h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm-48 12h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10zm12 0h10v10h-10z"/>
+    </g>
+    <text class="label cap" x="112" y="184">8-BIT</text>
+  </g>
+  <circle class="pg pg0" cx="112" cy="142" r="9"/>
+  <circle class="node nd0" cx="112" cy="142" r="9"/>
+  <g class="st1">
+    <path class="shd sh1" d="M332.5 125.5h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5zm6 0h5v3h-5z"/>
+    <g class="hp1">
+      <path class="px" transform="translate(320 48) scale(1.5)" d="M16.5 0.5h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-20 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-32 4h3v3h-3zm12 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-36 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-40 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-40 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm8 0h3v3h-3zm-44 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm-40 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm8 0h3v3h-3zm-40 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm8 0h3v3h-3zm-36 4h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm4 0h3v3h-3zm8 0h3v3h-3zm8 0h3v3h-3zm-28 4h3v3h-3zm8 0h3v3h-3zm8 0h3v3h-3zm8 0h3v3h-3zm-12 4h3v3h-3zm8 0h3v3h-3z"/>
+    </g>
+    <text class="label cap" x="356" y="184">16-BIT</text>
+  </g>
+  <circle class="pg pg1" cx="356" cy="142" r="9"/>
+  <circle class="node nd1" cx="356" cy="142" r="9"/>
+  <g class="st2">
+    <polygon class="shd sh2" points="628.8,127 620.4,130.2 600,131.5 579.6,130.2 571.2,127 579.6,123.8 600,122.5 620.4,123.8"/>
+    <g class="hp2">
+      <g class="fr fr0"><path class="fc f1" d="M603 79L568 72L600 47zM577 59L568 72L600 47z"/><path class="fc f2" d="M582 111L603 79L568 72zM603 79L600 47L634 70z"/><path class="fc f3" d="M600 121L582 111L623 109zM582 111L566 98L568 72zM582 111L603 79L623 109zM603 79L623 109L634 70zM632 96L623 109L634 70zM600 47L618 57L634 70z"/></g>
+      <g class="fr fr1"><path class="fc f1" d="M610 79L571 74L600 47zM572 60L571 74L600 47z"/><path class="fc f2" d="M589 112L610 79L571 74zM565 100L572 60L571 74zM610 79L600 47L635 68z"/><path class="fc f3" d="M600 121L589 112L565 100zM600 121L589 112L628 108zM589 112L565 100L571 74zM589 112L610 79L628 108zM610 79L628 108L635 68z"/></g>
+      <g class="fr fr2"><path class="fc f1" d="M617 78L576 76L600 47zM568 63L576 76L600 47z"/><path class="fc f2" d="M596 112L617 78L576 76zM566 103L568 63L576 76z"/><path class="fc f3" d="M600 121L596 112L566 103zM600 121L596 112L632 105zM596 112L566 103L576 76zM596 112L617 78L632 105zM617 78L632 105L634 65zM617 78L600 47L634 65z"/></g>
+      <g class="fr fr3"><path class="fc f1" d="M623 77L582 78L600 47zM566 65L582 78L600 47z"/><path class="fc f2" d="M568 105L566 65L582 78z"/><path class="fc f3" d="M600 121L603 112L568 105zM600 121L603 112L634 103zM603 112L568 105L582 78zM603 112L623 77L634 103zM603 112L623 77L582 78zM623 77L634 103L632 63zM623 77L600 47L632 63z"/></g>
+      <g class="fr fr4"><path class="fc f1" d="M565 67L589 79L600 47z"/><path class="fc f2" d="M571 107L565 67L589 79zM628 75L589 79L600 47z"/><path class="fc f3" d="M600 121L610 112L571 107zM600 121L610 112L635 101zM610 112L571 107L589 79zM610 112L628 75L635 101zM610 112L628 75L589 79zM628 75L635 101L629 61zM628 75L600 47L629 61z"/></g>
+      <g class="fr fr5"><path class="fc f1" d="M566 70L596 79L600 47z"/><path class="fc f2" d="M576 109L566 70L596 79zM632 73L596 79L600 47zM566 70L600 47L583 57z"/><path class="fc f3" d="M600 121L617 111L576 109zM617 111L576 109L596 79zM617 111L632 73L634 98zM617 111L632 73L596 79zM576 109L566 70L568 95zM632 73L600 47L624 59z"/></g>
+    </g>
+    <text class="label cap" x="600" y="184">32-BIT</text>
+  </g>
+  <circle class="pg pg2" cx="600" cy="142" r="9"/>
+  <circle class="node nd2" cx="600" cy="142" r="9"/>
+  <g class="st3">
+    <ellipse class="shd sh3" cx="844" cy="127" rx="28.8" ry="4.5"/>
+    <g class="hp3">
+      <circle class="ball" cx="844" cy="84" r="36"/>
+      <circle class="shade" cx="844" cy="84" r="36"/>
+      <circle class="spec" cx="844" cy="84" r="36"/>
+    </g>
+    <text class="label cap" x="844" y="184">64-BIT</text>
+  </g>
+  <circle class="pg pg3" cx="844" cy="142" r="9"/>
+  <circle class="node nd3" cx="844" cy="142" r="9"/>
+  <g class="st4">
+    <ellipse class="shd sh4" cx="1088" cy="127" rx="28.8" ry="4.5"/>
+    <g class="hp4">
+      <circle class="halo" cx="1088" cy="84" r="52"/>
+      <g class="sq">
+        <circle class="ball" cx="1088" cy="84" r="36"/>
+        <circle class="shade" cx="1088" cy="84" r="36"/>
+        <g class="clip"><g class="orb"><circle class="spec2" cx="1088" cy="84" r="42"/><circle class="glint" cx="1076" cy="70.7" r="3.9"/></g></g>
+        <path class="rim" d="M1119.5 95.5A33.5 33.5 0 0 1 1076.5 115.5"/>
+      </g>
+      <path class="spark" d="M1127 44Q1127 52 1135 52Q1127 52 1127 60Q1127 52 1119 52Q1127 52 1127 44z"/>
+    </g>
+    <text class="label cap" x="1088" y="184">TODAY</text>
+  </g>
+  <circle class="pg pg4" cx="1088" cy="142" r="9"/>
+  <circle class="node nd4" cx="1088" cy="142" r="9"/>
+  <path class="sig" pathLength="1" d="M7 142 L1193 142"/>
+</svg>

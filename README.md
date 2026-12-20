@@ -107,7 +107,14 @@ I'm the founder and director of [Progressive Robot](https://www.progressiverobot
   <img src="assets/origin-light.svg" alt="A two-line BASIC program types itself, then runs and prints HELLO, WORLD forever: where it started, on a ZX Spectrum in 1989.">
 </picture>
 
-It started in 1989 with a ZX Spectrum. I was seven, typing in BASIC to see what the machine would do. Later I hacked my way into my brother's 486 SX-25 because he wouldn't let me play Monkey Island. The passion never wore off.
+It started in 1989 with a ZX Spectrum. I was seven, typing in BASIC to see what the machine would do. Later I hacked my way into my brother's 486 SX-25 because he wouldn't let me play Monkey Island. That curiosity never went away.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generations-dark.svg">
+  <img src="assets/generations-light.svg" alt="One ball drawn the way each generation of games drew it, bouncing in turn: 8-bit pixels (ZX Spectrum, Commodore 64, Amstrad CPC, NES, Master System), finer 16-bit pixels (Amiga, Atari ST, SNES, Mega Drive), 32-bit polygons (PlayStation, Saturn), a smooth 64-bit sphere (N64), and a glowing one for everything since, from the Dreamcast, PlayStation 2, Xbox and GameCube to today's consoles.">
+</picture>
+
+Being an 80s baby meant growing up with every generation of games: 8-bit on the Commodore 64, 16-bit on the Amiga while Nintendo fought Sega, 32-bit when the PlayStation arrived and games went 3D, and 64-bit on the N64. I never grew out of it, and I still play today.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/shelf-dark.svg">
@@ -135,6 +142,8 @@ Professionally, I have worked with systems since Windows 2000 (NT 5.0), and I ha
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2019-dark.svg"><img width="410" src="assets/path-2019-light.svg" alt="2019 to 2024: freelance developer and consultant for agencies and businesses, covering integrations, SEO, automation and legacy systems."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2024-dark.svg"><img width="410" src="assets/path-2024-light.svg" alt="2024: founded Progressive Robot, bringing web development, AI automation, SEO and consultancy together."></picture>
 </p>
+
+> The technology has changed. The curiosity hasn't.
 
 ## What I do
 
