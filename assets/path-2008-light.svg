@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
-  <title id="t">Servers and networks</title>
-  <desc id="d">2008 TO 2012. Servers and networks: Co-founded a company: managed; hosting, Linux and networks. A server rack of three units whose status lights blink in sequence; a signal then leaves along a network link to a node that pings.</desc>
+  <title id="t">Computers in Distress</title>
+  <desc id="d">2008 TO 2012 / CO-FOUNDED. Computers in Distress: Server and networking company; Managed hosting, Linux, networks. A server rack of three units whose status lights blink in sequence; a signal then leaves along a network link to a node that pings.</desc>
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
       <stop class="sa" offset="0"/>
@@ -86,9 +86,9 @@
   </g>
   <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
   <g class="text">
-    <text class="eyebrow" x="151" y="46">2008 TO 2012</text>
-    <text class="title" x="148" y="88">Servers and networks</text>
-    <text class="line" x="150" y="126">Co-founded a company: managed</text>
-    <text class="line" x="150" y="157">hosting, Linux and networks</text>
+    <text class="eyebrow" x="151" y="46">2008 TO 2012 / CO-FOUNDED</text>
+    <text class="title" x="148" y="88">Computers in Distress</text>
+    <text class="line" x="150" y="126">Server and networking company</text>
+    <text class="line" x="150" y="157">Managed hosting, Linux, networks</text>
   </g>
 </svg>

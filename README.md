@@ -130,7 +130,7 @@ Professionally, I have worked with systems since Windows 2000 (NT 5.0), and I ha
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2006-dark.svg"><img width="410" src="assets/path-2006-light.svg" alt="2006: database developer. Relational data, SQL, indexing and reporting."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2008-dark.svg"><img width="410" src="assets/path-2008-light.svg" alt="2008 to 2012: co-founded a server and networking company covering managed hosting, Linux administration and business networks."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2008-dark.svg"><img width="410" src="assets/path-2008-light.svg" alt="2008 to 2012: co-founded Computers in Distress Ltd, a server and networking company covering managed hosting, Linux administration and business networks."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2012-dark.svg"><img width="410" src="assets/path-2012-light.svg" alt="2012 to 2019: built and supported e-commerce platforms, including Zen Cart, WooCommerce, Magento and custom PHP stores."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2019-dark.svg"><img width="410" src="assets/path-2019-light.svg" alt="2019 to 2024: freelance developer and consultant for agencies and businesses, covering integrations, SEO, automation and legacy systems."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2024-dark.svg"><img width="410" src="assets/path-2024-light.svg" alt="2024: founded Progressive Robot, bringing web development, AI automation, SEO and consultancy together."></picture>
