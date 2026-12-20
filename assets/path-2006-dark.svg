@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Database developer</title>
+  <desc id="d">2006. Database developer: Relational data, SQL,; indexing and reporting. A database cylinder of three stacked discs: a query lights the discs from top to bottom, then the result runs out to a node that pings.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .database-fill { fill: url(#g); opacity: .16; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the top disc draws, then the body and its two rings; the link and node follow. */
+      .database-top { stroke-dasharray: 1; animation: database-draw .7s cubic-bezier(.55,.06,.2,1) both; }
+      .database-side { stroke-dasharray: 1; animation: database-draw .8s cubic-bezier(.55,.06,.2,1) .25s both; }
+      .database-r1 { stroke-dasharray: 1; animation: database-draw .45s cubic-bezier(.55,.06,.2,1) .6s both; }
+      .database-r2 { stroke-dasharray: 1; animation: database-draw .45s cubic-bezier(.55,.06,.2,1) .75s both; }
+      .database-body { animation: database-fade .5s ease-out .8s both; }
+      .database-track { animation: database-fade .4s ease-out .9s both; }
+      .database-pop { animation: database-pop .45s cubic-bezier(.3,1.5,.5,1) 1s both; }
+      /* Loop (5s): the query sweeps down through the three discs, the result leaves along the link, the node pings. */
+      .database-f1 { animation: database-light 5s ease-in-out 1.4s infinite both; }
+      .database-f2 { animation: database-light 5s ease-in-out 1.95s infinite both; }
+      .database-f3 { animation: database-light 5s ease-in-out 2.5s infinite both; }
+      .database-link { stroke-dasharray: 1; animation: database-send 5s cubic-bezier(.55,.06,.2,1) 1.4s infinite both; }
+      .database-node { animation: database-beat 5s ease-in-out 1.4s infinite both; }
+      .database-ping { animation: database-ring 5s ease-out 1.4s infinite both; }
+      @keyframes database-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes database-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes database-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes database-light { 0% { opacity: .16; } 6%, 14% { opacity: .9; } 30%, 100% { opacity: .16; } }
+      @keyframes database-send {
+        0%, 36% { stroke-dashoffset: 1; opacity: 0; }
+        38% { stroke-dashoffset: 1; opacity: 1; }
+        48%, 80% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        88%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes database-beat { 0%, 46%, 62%, 100% { transform: scale(1); } 52% { transform: scale(1.4); } }
+      @keyframes database-ring {
+        0%, 46% { transform: scale(1); opacity: 0; }
+        49% { transform: scale(1.1); opacity: .9; }
+        68%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="ghair database-track" d="M75 82H100"/>
+    <path class="gink database-link" pathLength="1" d="M75 82H100"/>
+    <g class="database-body">
+      <path class="database-fill database-f1" d="M9 24A33 11 0 0 1 75 24V47A33 11 0 0 1 9 47Z"/>
+      <path class="database-fill database-f2" d="M9 47A33 11 0 0 0 75 47V70A33 11 0 0 1 9 70Z"/>
+      <path class="database-fill database-f3" d="M9 70A33 11 0 0 0 75 70V93A33 11 0 0 1 9 93Z"/>
+    </g>
+    <path class="gln database-top" pathLength="1" d="M9 24A33 11 0 0 1 75 24A33 11 0 0 1 9 24Z"/>
+    <path class="gln database-side" pathLength="1" d="M9 24V93A33 11 0 0 0 75 93V24"/>
+    <path class="gln database-r1" pathLength="1" d="M9 47A33 11 0 0 0 75 47"/>
+    <path class="gln database-r2" pathLength="1" d="M9 70A33 11 0 0 0 75 70"/>
+    <circle class="gping database-ping" cx="100" cy="82" r="7"/>
+    <g class="gc database-pop"><circle class="gfill gc database-node" cx="100" cy="82" r="7"/></g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="eyebrow" x="151" y="46">2006</text>
+    <text class="title" x="148" y="88">Database developer</text>
+    <text class="line" x="150" y="126">Relational data, SQL,</text>
+    <text class="line" x="150" y="157">indexing and reporting</text>
+  </g>
+</svg>

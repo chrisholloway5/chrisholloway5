@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Blockchain</title>
+  <desc id="d">Blockchain: Smart contracts; Cryptocurrency and tokens; Wallet-based authentication. Three blocks step down in a linked chain; a signal runs along the chain and lights each block in turn.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .blocks-b { fill: none; stroke: url(#g); stroke-width: 6; stroke-linejoin: round; }
+    .blocks-core { fill: url(#g); }
+    .blocks-sig { fill: none; stroke: var(--signal); stroke-width: 9; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: blocks pop and links draw, one after another. */
+      .blocks-1 { animation: blocks-pop .5s cubic-bezier(.3,1.5,.5,1) .2s both; }
+      .blocks-2 { animation: blocks-pop .5s cubic-bezier(.3,1.5,.5,1) .6s both; }
+      .blocks-3 { animation: blocks-pop .5s cubic-bezier(.3,1.5,.5,1) 1s both; }
+      .blocks-l1 { stroke-dasharray: 1; animation: blocks-draw .35s ease-out .45s both; }
+      .blocks-l2 { stroke-dasharray: 1; animation: blocks-draw .35s ease-out .85s both; }
+      /* Loop (6s): a signal travels the chain and each block lights as it passes. */
+      .blocks-c1 { animation: blocks-light1 6s ease-in-out 1.7s infinite; }
+      .blocks-c2 { animation: blocks-light2 6s ease-in-out 1.7s infinite; }
+      .blocks-c3 { animation: blocks-light3 6s ease-in-out 1.7s infinite; }
+      .blocks-sig { animation: blocks-travel 6s linear 1.7s infinite; }
+      @keyframes blocks-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes blocks-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes blocks-travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 3% { opacity: 1; } 27% { opacity: 1; } 30%, 100% { stroke-dashoffset: -.99; opacity: 0; } }
+      @keyframes blocks-light1 { 0% { opacity: .3; } 4% { opacity: 1; } 45% { opacity: 1; } 60%, 100% { opacity: .3; } }
+      @keyframes blocks-light2 { 0%, 12% { opacity: .3; } 17% { opacity: 1; } 50% { opacity: 1; } 65%, 100% { opacity: .3; } }
+      @keyframes blocks-light3 { 0%, 25% { opacity: .3; } 30% { opacity: 1; } 55% { opacity: 1; } 70%, 100% { opacity: .3; } }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="gln blocks-l1" pathLength="1" d="M41 41L48 49"/>
+    <path class="gln blocks-l2" pathLength="1" d="M80 80L87 88"/>
+    <g class="gc blocks-1"><rect class="blocks-b" x="9" y="9" width="32" height="32" rx="8"/><rect class="blocks-core blocks-c1" x="19" y="19" width="12" height="12" rx="3"/></g>
+    <g class="gc blocks-2"><rect class="blocks-b" x="48" y="48" width="32" height="32" rx="8"/><rect class="blocks-core blocks-c2" x="58" y="58" width="12" height="12" rx="3"/></g>
+    <g class="gc blocks-3"><rect class="blocks-b" x="87" y="87" width="32" height="32" rx="8"/><rect class="blocks-core blocks-c3" x="97" y="97" width="12" height="12" rx="3"/></g>
+    <path class="blocks-sig" pathLength="1" d="M25 25L103 103"/>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">Blockchain</text>
+    <text class="line" x="150" y="110">Smart contracts</text>
+    <text class="line" x="150" y="141">Cryptocurrency and tokens</text>
+    <text class="line" x="150" y="172">Wallet-based authentication</text>
+  </g>
+</svg>

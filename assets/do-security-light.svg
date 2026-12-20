@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Security</title>
+  <desc id="d">Security: Threat intelligence; Vulnerability and pen testing; Incident response, compliance. A shield: a scan line sweeps down through it, then a tick draws itself in the centre and holds.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <clipPath id="shield-clip"><path d="M60 10L102 24V56C102 84 83 101 60 110C37 101 18 84 18 56V24Z"/></clipPath>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .shield-scan { opacity: 0; }
+    .shield-beam { fill: none; stroke: var(--signal); stroke-width: 6; stroke-linecap: round; }
+    .shield-band { fill: var(--signal); fill-opacity: .16; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the shield draws on. */
+      .shield-body { stroke-dasharray: 1; animation: shield-draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      /* Loop (6s): a scan sweeps down, the tick draws, the shield beats once, hold, reset. */
+      .shield-scan { animation: shield-sweep 6s linear 1.1s infinite both; }
+      .shield-tick { stroke-dasharray: 1; animation: shield-check 6s cubic-bezier(.55,.06,.2,1) 1.1s infinite both; }
+      .shield-all { animation: shield-beat 6s ease-in-out 1.1s infinite; }
+      @keyframes shield-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes shield-sweep {
+        0% { transform: translateY(0); opacity: 0; }
+        3%, 36% { opacity: 1; }
+        40%, 100% { transform: translateY(82px); opacity: 0; }
+      }
+      @keyframes shield-check {
+        0%, 41% { stroke-dashoffset: 1; opacity: 0; }
+        43% { stroke-dashoffset: 1; opacity: 1; }
+        52%, 88% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        96%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes shield-beat { 0%, 51%, 62%, 100% { transform: scale(1); } 56% { transform: scale(1.06); } }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <g clip-path="url(#shield-clip)">
+      <g class="shield-scan">
+        <rect class="shield-band" x="12" y="2" width="96" height="18"/>
+        <path class="shield-beam" d="M12 20H108"/>
+      </g>
+    </g>
+    <g class="gc shield-all">
+      <path class="gln shield-body" pathLength="1" d="M60 10L102 24V56C102 84 83 101 60 110C37 101 18 84 18 56V24Z"/>
+      <path class="gink shield-tick" pathLength="1" d="M42 58L55 71L79 45"/>
+    </g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">Security</text>
+    <text class="line" x="150" y="110">Threat intelligence</text>
+    <text class="line" x="150" y="141">Vulnerability and pen testing</text>
+    <text class="line" x="150" y="172">Incident response, compliance</text>
+  </g>
+</svg>

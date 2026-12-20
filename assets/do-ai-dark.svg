@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">AI and automation</title>
+  <desc id="d">AI and automation: AI strategy and ML models; LLM integrations and RAG; Workflow and process automation. A small neural network of seven nodes in three columns; a pulse runs left to right along the links and each node lights as it arrives.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .ai-dim { fill: var(--hair); }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the unlit network appears, column by column. */
+      .ai-track { stroke-dasharray: 1; animation: ai-draw .5s cubic-bezier(.55,.06,.2,1) .15s both; }
+      .ai-d1 { animation: ai-pop .45s cubic-bezier(.3,1.5,.5,1) both; }
+      .ai-d2 { animation: ai-pop .45s cubic-bezier(.3,1.5,.5,1) .15s both; }
+      .ai-d3 { animation: ai-pop .45s cubic-bezier(.3,1.5,.5,1) .3s both; }
+      /* Loop (5s): the pulse lights column 1, runs the links, lights column 2, and so on; then it dims in the same order. */
+      .ai-c1 { animation: ai-lit 5s ease-in-out .6s infinite both; }
+      .ai-f1 { stroke-dasharray: 1; animation: ai-flow 5s cubic-bezier(.55,.06,.2,1) .75s infinite both; }
+      .ai-c2 { animation: ai-lit 5s ease-in-out 1.3s infinite both; }
+      .ai-f2 { stroke-dasharray: 1; animation: ai-flow 5s cubic-bezier(.55,.06,.2,1) 1.45s infinite both; }
+      .ai-c3 { animation: ai-lit 5s ease-in-out 2s infinite both; }
+      @keyframes ai-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes ai-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes ai-lit {
+        0% { opacity: 0; transform: scale(.7); }
+        3% { opacity: 1; transform: scale(1.25); }
+        8%, 60% { opacity: 1; transform: scale(1); }
+        70%, 100% { opacity: 0; transform: scale(.7); }
+      }
+      @keyframes ai-flow {
+        0% { stroke-dashoffset: 1; opacity: 0; }
+        2% { opacity: 1; }
+        11%, 60% { stroke-dashoffset: 0; opacity: 1; animation-timing-function: ease-in-out; }
+        70%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="ghair ai-track" pathLength="1" d="M25.2 36.6L52.8 23.4"/>
+    <path class="ghair ai-track" pathLength="1" d="M25.2 43.4L52.8 56.6"/>
+    <path class="ghair ai-track" pathLength="1" d="M25.2 76.6L52.8 63.4"/>
+    <path class="ghair ai-track" pathLength="1" d="M25.2 83.4L52.8 96.6"/>
+    <path class="ghair ai-track" pathLength="1" d="M67.2 23.4L94.8 36.6"/>
+    <path class="ghair ai-track" pathLength="1" d="M67.2 56.6L94.8 43.4"/>
+    <path class="ghair ai-track" pathLength="1" d="M67.2 63.4L94.8 76.6"/>
+    <path class="ghair ai-track" pathLength="1" d="M67.2 96.6L94.8 83.4"/>
+    <path class="gink ai-f1" pathLength="1" d="M25.2 36.6L52.8 23.4"/>
+    <path class="gink ai-f1" pathLength="1" d="M25.2 43.4L52.8 56.6"/>
+    <path class="gink ai-f1" pathLength="1" d="M25.2 76.6L52.8 63.4"/>
+    <path class="gink ai-f1" pathLength="1" d="M25.2 83.4L52.8 96.6"/>
+    <path class="gink ai-f2" pathLength="1" d="M67.2 23.4L94.8 36.6"/>
+    <path class="gink ai-f2" pathLength="1" d="M67.2 56.6L94.8 43.4"/>
+    <path class="gink ai-f2" pathLength="1" d="M67.2 63.4L94.8 76.6"/>
+    <path class="gink ai-f2" pathLength="1" d="M67.2 96.6L94.8 83.4"/>
+    <circle class="ai-dim gc ai-d1" cx="18" cy="40" r="9"/>
+    <circle class="ai-dim gc ai-d1" cx="18" cy="80" r="9"/>
+    <circle class="ai-dim gc ai-d2" cx="60" cy="20" r="9"/>
+    <circle class="ai-dim gc ai-d2" cx="60" cy="60" r="9"/>
+    <circle class="ai-dim gc ai-d2" cx="60" cy="100" r="9"/>
+    <circle class="ai-dim gc ai-d3" cx="102" cy="40" r="9"/>
+    <circle class="ai-dim gc ai-d3" cx="102" cy="80" r="9"/>
+    <circle class="gfill gc ai-c1" cx="18" cy="40" r="10"/>
+    <circle class="gfill gc ai-c1" cx="18" cy="80" r="10"/>
+    <circle class="gfill gc ai-c2" cx="60" cy="20" r="10"/>
+    <circle class="gfill gc ai-c2" cx="60" cy="60" r="10"/>
+    <circle class="gfill gc ai-c2" cx="60" cy="100" r="10"/>
+    <circle class="gfill gc ai-c3" cx="102" cy="40" r="10"/>
+    <circle class="gfill gc ai-c3" cx="102" cy="80" r="10"/>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">AI and automation</text>
+    <text class="line" x="150" y="110">AI strategy and ML models</text>
+    <text class="line" x="150" y="141">LLM integrations and RAG</text>
+    <text class="line" x="150" y="172">Workflow and process automation</text>
+  </g>
+</svg>

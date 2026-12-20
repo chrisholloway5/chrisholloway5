@@ -109,11 +109,12 @@ I'm the founder and director of [Progressive Robot](https://www.progressiverobot
 
 It started in 1989 with a ZX Spectrum. I was seven, typing in BASIC to see what the machine would do. Later I hacked my way into my brother's 486 SX-25 because he wouldn't let me play Monkey Island. The passion never wore off.
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/retro-dark.svg"><img align="left" width="120" src="assets/retro-light.svg" alt=""></picture>
-  I still love the old machines. I own a Commodore PET 2001 and most of the games consoles released since 1983, including the NES, SNES, Mega Drive and N64.
-</p>
-<br clear="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shelf-dark.svg">
+  <img src="assets/shelf-light.svg" alt="The collection on a shelf: a Commodore PET 2001 and controllers for the NES, SNES, Mega Drive and N64.">
+</picture>
+
+I still love the old machines, and I keep a collection of them. It includes a Commodore PET 2001, the 1977 all-in-one with its keyboard, screen and cassette deck built into a single metal case, and most of the games consoles released since 1983, among them the NES, SNES, Mega Drive and N64. Machines that did so much with so little are still the ones I admire most.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/servers-dark.svg">
@@ -127,13 +128,32 @@ Professionally, I have worked with systems since Windows 2000 (NT 5.0), and I ha
   <img src="assets/timeline-light.svg" alt="Career timeline from 2006 to now: databases, hosting, e-commerce, consulting, Progressive Robot.">
 </picture>
 
-- **2006** — Started as a database developer: relational data, SQL, indexing and reporting.
-- **2008 to 2012** — Co-founded a server and networking company covering managed hosting, Linux administration and business networks.
-- **2012 to 2019** — Built and supported e-commerce platforms, including Zen Cart, WooCommerce, Magento and custom PHP stores.
-- **2019 to 2024** — Freelance developer and consultant for agencies and businesses: integrations, SEO, automation and legacy systems.
-- **2024** — Founded Progressive Robot, bringing web development, AI automation, SEO and consultancy together under one specialist technical partner.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2006-dark.svg"><img width="410" src="assets/path-2006-light.svg" alt="2006: database developer. Relational data, SQL, indexing and reporting."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2008-dark.svg"><img width="410" src="assets/path-2008-light.svg" alt="2008 to 2012: co-founded a server and networking company covering managed hosting, Linux administration and business networks."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2012-dark.svg"><img width="410" src="assets/path-2012-light.svg" alt="2012 to 2019: built and supported e-commerce platforms, including Zen Cart, WooCommerce, Magento and custom PHP stores."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2019-dark.svg"><img width="410" src="assets/path-2019-light.svg" alt="2019 to 2024: freelance developer and consultant for agencies and businesses, covering integrations, SEO, automation and legacy systems."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-2024-dark.svg"><img width="410" src="assets/path-2024-light.svg" alt="2024: founded Progressive Robot, bringing web development, AI automation, SEO and consultancy together."></picture>
+</p>
 
 ## What I do
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-software-dark.svg"><img width="410" src="assets/do-software-light.svg" alt="Software development: web and mobile development; PHP, Laravel, Symfony and WordPress; APIs, integrations and refactoring."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-ecommerce-dark.svg"><img width="410" src="assets/do-ecommerce-light.svg" alt="E-commerce: Zen Cart, WooCommerce and Magento; Stripe, PayPal, Sage Pay and Klarna; checkout, shipping and migrations."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-infrastructure-dark.svg"><img width="410" src="assets/do-infrastructure-light.svg" alt="Infrastructure: networks, servers and data centres; cloud and virtualisation; Linux, Docker, CI/CD and monitoring."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-email-dark.svg"><img width="410" src="assets/do-email-light.svg" alt="Email: hMailServer services; hMailServer 6, maintained for Windows and Linux."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-security-dark.svg"><img width="410" src="assets/do-security-light.svg" alt="Security: threat intelligence; vulnerability and penetration testing; incident response and compliance."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-ai-dark.svg"><img width="410" src="assets/do-ai-light.svg" alt="AI and automation: AI strategy and ML models; LLM integrations and retrieval-augmented generation; workflow and process automation."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-data-dark.svg"><img width="410" src="assets/do-data-light.svg" alt="Data: MySQL, PostgreSQL, MSSQL and Redis; schema design and query tuning; warehousing and analytics."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-blockchain-dark.svg"><img width="410" src="assets/do-blockchain-light.svg" alt="Blockchain: smart contracts; cryptocurrency and tokens; wallet-based authentication."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-iot-dark.svg"><img width="410" src="assets/do-iot-light.svg" alt="Internet of Things: IoT solutions, device management and data analytics."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-consulting-dark.svg"><img width="410" src="assets/do-consulting-light.svg" alt="Consulting: IT governance and strategy; service and project management; technical SEO."></picture>
+</p>
+
+<details>
+<summary>In detail</summary>
+<br>
 
 - **Software development** — web and mobile development; PHP 8.x, Laravel, Symfony components and custom WordPress; REST APIs, webhooks, queues and third-party integrations; legacy platform rescue and refactoring.
 - **E-commerce** — Zen Cart, WooCommerce, Magento, Shopify and bespoke PHP stores; Stripe, PayPal, Sage Pay, Klarna and custom checkout workflows; shipping rules, tax logic, stock sync and migrations.
@@ -145,6 +165,8 @@ Professionally, I have worked with systems since Windows 2000 (NT 5.0), and I ha
 - **Blockchain** — smart contracts, cryptocurrency and token integrations; wallet-based authentication.
 - **Internet of Things** — IoT solutions, device management and data analytics.
 - **Consulting and operations** — technology consulting, IT governance and strategic planning; IT service management and project management; technical SEO.
+
+</details>
 
 ## Toolbox
 

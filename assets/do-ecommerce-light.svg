@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">E-commerce</title>
+  <desc id="d">E-commerce: Zen Cart, WooCommerce, Magento; Stripe, PayPal, Sage Pay, Klarna; Checkout, shipping, migrations. A shopping cart: a parcel drops into the basket, the cart dips under the weight and rolls forward on turning wheels.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .cart-tape { stroke-linecap: butt; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the cart draws on from the handle, then the wheels pop. */
+      .cart-frame { stroke-dasharray: 1; animation: cart-draw 1s cubic-bezier(.55,.06,.2,1) both; }
+      .cart-w1 { animation: cart-pop .45s cubic-bezier(.3,1.5,.5,1) .7s both; }
+      .cart-w2 { animation: cart-pop .45s cubic-bezier(.3,1.5,.5,1) .85s both; }
+      /* Loop (5s): a parcel appears above the cart and drops in, the basket dips, the cart rolls forward, holds, rolls back empty. */
+      .cart-drop { animation: cart-fall 5s linear 1.4s infinite both; }
+      .cart-bump { animation: cart-dip 5s ease-in-out 1.4s infinite both; }
+      .cart-ride { animation: cart-go 5s ease-in-out 1.4s infinite both; }
+      .cart-wheel { animation: cart-roll 5s ease-in-out 1.4s infinite both; }
+      @keyframes cart-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes cart-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes cart-fall {
+        0%, 6% { transform: translateY(-48px) scale(.4); opacity: 0; animation-timing-function: cubic-bezier(.3,1.5,.5,1); }
+        13%, 28% { transform: translateY(-48px) scale(1); opacity: 1; animation-timing-function: cubic-bezier(.5,0,.9,.5); }
+        40%, 85% { transform: translateY(0) scale(1); opacity: 1; animation-timing-function: ease-in; }
+        91%, 100% { transform: translateY(0) scale(.4); opacity: 0; }
+      }
+      @keyframes cart-dip {
+        0%, 39% { transform: translateY(0); }
+        43% { transform: translateY(4px); }
+        47% { transform: translateY(-1.5px); }
+        51%, 100% { transform: translateY(0); }
+      }
+      @keyframes cart-go {
+        0%, 50% { transform: translateX(0); }
+        66%, 85% { transform: translateX(6px); }
+        97%, 100% { transform: translateX(0); }
+      }
+      @keyframes cart-roll {
+        0%, 50% { transform: rotate(0deg); }
+        66%, 85% { transform: rotate(360deg); }
+        97%, 100% { transform: rotate(0deg); }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <g class="cart-ride">
+      <g class="cart-bump">
+        <g class="gc cart-drop"><rect class="ginkf" x="49" y="55" width="26" height="26" rx="6"/><path class="gmark cart-tape" d="M62 55V65"/></g>
+        <path class="gln cart-frame" pathLength="1" d="M6 36H19L32 84H91L103 48H23"/>
+      </g>
+      <g class="gc cart-w1"><g class="gc cart-wheel"><circle class="gfill" cx="44" cy="103" r="9"/><path class="gmark" d="M41 103H47"/></g></g>
+      <g class="gc cart-w2"><g class="gc cart-wheel"><circle class="gfill" cx="80" cy="103" r="9"/><path class="gmark" d="M77 103H83"/></g></g>
+    </g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">E-commerce</text>
+    <text class="line" x="150" y="110">Zen Cart, WooCommerce, Magento</text>
+    <text class="line" x="150" y="141">Stripe, PayPal, Sage Pay, Klarna</text>
+    <text class="line" x="150" y="172">Checkout, shipping, migrations</text>
+  </g>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-labelledby="t d">
+  <title id="t">The collection</title>
+  <desc id="d">A shelf holding a Commodore PET 2001 style computer with a blinking cursor and four games controllers, captioned NES, SNES, Mega Drive and N64. A signal runs along the shelf and each one pings as it passes; the buttons glow in turn.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .label { font: 600 22px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: var(--accent); }
+    .cap { text-anchor: middle; }
+    .trace { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; }
+    .ln { fill: none; stroke: url(#g); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke-width: 4; stroke-opacity: .6; }
+    .keys { fill: none; stroke: url(#g); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1 9.5; stroke-opacity: .7; }
+    .dp { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; }
+    .hairl { fill: none; stroke: var(--hair); stroke-width: 4; stroke-linecap: round; }
+    .node, .led { fill: url(#g); }
+    .pg { fill: none; stroke: url(#g); stroke-width: 3; opacity: 0; }
+    .node, .pg, .stick { transform-box: fill-box; transform-origin: center; }
+    .sig { fill: none; stroke: var(--signal); stroke-width: 11; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    /* On a phone the strip is small: enlarge the captions so they stay readable. */
+    @media (max-width: 480px) { .label { font-size: 28px; letter-spacing: 2px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.55,.06,.2,1) .2s both; }
+      .st0 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.25s both; }
+      .nd0 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.39s both; }
+      .st1 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.47s both; }
+      .nd1 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 0.69s both; }
+      .st2 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.69s both; }
+      .nd2 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.00s both; }
+      .st3 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 0.91s both; }
+      .nd3 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.31s both; }
+      .st4 { animation: rise .7s cubic-bezier(.2,.7,.2,1) 1.13s both; }
+      .nd4 { animation: pop .5s cubic-bezier(.3,1.5,.5,1) 1.61s both; }
+      .sig { animation: travel 9s linear 1.9s infinite; }
+      .pg0 { animation: ping0 9s ease-out 1.9s infinite; }
+      .pg1 { animation: ping1 9s ease-out 1.9s infinite; }
+      .pg2 { animation: ping2 9s ease-out 1.9s infinite; }
+      .pg3 { animation: ping3 9s ease-out 1.9s infinite; }
+      .pg4 { animation: ping4 9s ease-out 1.9s infinite; }
+      .cur { animation: blink 1.8s ease-in-out infinite; }
+      .b0 { animation: glow 2.2s ease-in-out 0.00s infinite; }
+      .b1 { animation: glow 2.2s ease-in-out 1.10s infinite; }
+      .c0 { animation: glow 2.8s ease-in-out 0.00s infinite; }
+      .c1 { animation: glow 2.8s ease-in-out 0.70s infinite; }
+      .c2 { animation: glow 2.8s ease-in-out 1.40s infinite; }
+      .c3 { animation: glow 2.8s ease-in-out 2.10s infinite; }
+      .d0 { animation: glow 2.4s ease-in-out 0.00s infinite; }
+      .d1 { animation: glow 2.4s ease-in-out 0.80s infinite; }
+      .d2 { animation: glow 2.4s ease-in-out 1.60s infinite; }
+      .e0 { animation: glow 2.2s ease-in-out 0.00s infinite; }
+      .e1 { animation: glow 2.2s ease-in-out 1.10s infinite; }
+      .stick { animation: wiggle 3s ease-in-out infinite; }
+      @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes travel { 0% { stroke-dashoffset: .0002; opacity: 0; } 1.5% { opacity: 1; } 55% { opacity: 1; } 57.78%, 100% { stroke-dashoffset: -.995; opacity: 0; } }
+      @keyframes ping0 { 0%, 5.23% { transform: scale(1); opacity: 0; } 6.35% { transform: scale(1); opacity: .75; } 19.12%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping1 { 0%, 17.06% { transform: scale(1); opacity: 0; } 18.17% { transform: scale(1); opacity: .75; } 30.95%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping2 { 0%, 28.89% { transform: scale(1); opacity: 0; } 30% { transform: scale(1); opacity: .75; } 42.78%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping3 { 0%, 40.72% { transform: scale(1); opacity: 0; } 41.83% { transform: scale(1); opacity: .75; } 54.6%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes ping4 { 0%, 52.54% { transform: scale(1); opacity: 0; } 53.65% { transform: scale(1); opacity: .75; } 66.43%, 100% { transform: scale(3); opacity: 0; } }
+      @keyframes glow { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .12; } }
+      @keyframes wiggle { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(4px, -2px); } 75% { transform: translate(-4px, 2px); } }
+    }
+  </style>
+  <!-- EDIT: heading -->
+  <text class="label" x="4" y="22">THE COLLECTION</text>
+  <path class="trace" pathLength="1" d="M7 142 L1193 142"/>
+  <g class="st0">
+    <g>
+      <path class="ln" d="M82 50H142L153 96H71Z"/>
+      <rect class="ln thin" x="91" y="59" width="42" height="27" rx="5"/>
+      <rect class="led cur" x="98" y="72" width="9" height="9" rx="1.5"/>
+      <rect class="ln" x="60" y="101" width="104" height="29" rx="7"/>
+      <path class="keys" d="M75 111H149M75 120H149"/>
+    </g>
+    <text class="label cap" x="112" y="184">PET 2001</text>
+  </g>
+  <circle class="pg pg0" cx="112" cy="142" r="9"/>
+  <circle class="node nd0" cx="112" cy="142" r="9"/>
+  <g class="st1">
+    <g>
+      <rect class="ln" x="304" y="84" width="104" height="46" rx="8"/>
+      <path class="dp" d="M320 107H336M328 99V115"/>
+      <path class="hairl" d="M347 113H354M361 113H368"/>
+      <circle class="led b0" cx="381" cy="107" r="6"/><circle class="led b1" cx="396" cy="107" r="6"/>
+    </g>
+    <text class="label cap" x="356" y="184">NES</text>
+  </g>
+  <circle class="pg pg1" cx="356" cy="142" r="9"/>
+  <circle class="node nd1" cx="356" cy="142" r="9"/>
+  <g class="st2">
+    <g>
+      <rect class="ln" x="544" y="84" width="112" height="46" rx="23"/>
+      <path class="dp" d="M561 107H577M569 99V115"/>
+      <path class="hairl" d="M592 111H598M603 111H609"/>
+      <circle class="led c0" cx="631" cy="97" r="4.6"/><circle class="led c1" cx="641" cy="107" r="4.6"/><circle class="led c2" cx="631" cy="117" r="4.6"/><circle class="led c3" cx="621" cy="107" r="4.6"/>
+    </g>
+    <text class="label cap" x="600" y="184">SNES</text>
+  </g>
+  <circle class="pg pg2" cx="600" cy="142" r="9"/>
+  <circle class="node nd2" cx="600" cy="142" r="9"/>
+  <g class="st3">
+    <g>
+      <path class="ln" d="M788 97Q788 80 805 80H883Q900 80 900 97V113Q900 130 885 130Q874 130 868 118H820Q814 130 803 130Q788 130 788 113Z"/>
+      <path class="dp" d="M805 100H821M813 92V108"/>
+      <circle class="led d0" cx="863" cy="105" r="4.8"/><circle class="led d1" cx="875" cy="99" r="4.8"/><circle class="led d2" cx="887" cy="95" r="4.8"/>
+    </g>
+    <text class="label cap" x="844" y="184">MEGA DRIVE</text>
+  </g>
+  <circle class="pg pg3" cx="844" cy="142" r="9"/>
+  <circle class="node nd3" cx="844" cy="142" r="9"/>
+  <g class="st4">
+    <g>
+      <path class="ln" d="M1036 81a11 11 0 0 1 11 -11h82a11 11 0 0 1 11 11v33a11 11 0 0 1 -22 0v-21h-19v23a11 11 0 0 1 -22 0v-23h-19v21a11 11 0 0 1 -22 0z"/>
+      <path class="dp" d="M1048 82H1060M1054 76V88"/>
+      <circle class="led stick" cx="1088" cy="103" r="6"/>
+      <circle class="led e0" cx="1117" cy="79" r="3.6"/><circle class="led e1" cx="1127" cy="85" r="3.6"/>
+    </g>
+    <text class="label cap" x="1088" y="184">N64</text>
+  </g>
+  <circle class="pg pg4" cx="1088" cy="142" r="9"/>
+  <circle class="node nd4" cx="1088" cy="142" r="9"/>
+  <path class="sig" pathLength="1" d="M7 142 L1193 142"/>
+</svg>

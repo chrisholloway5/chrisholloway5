@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Internet of Things</title>
+  <desc id="d">Internet of Things: IoT solutions; Device management; Data analytics. A sensor sends three radio waves out one after another; a second, smaller device lights up when they reach it.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .iot-dim { fill: var(--hair); }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: both devices draw on, the sensor's dot pops, the wave tracks fade in. */
+      .iot-dev1 { stroke-dasharray: 1; animation: iot-draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .iot-dev2 { stroke-dasharray: 1; animation: iot-draw .7s cubic-bezier(.55,.06,.2,1) .2s both; }
+      .iot-track { animation: iot-fade .4s ease-out .5s both; }
+      .iot-dim { animation: iot-pop .45s cubic-bezier(.3,1.5,.5,1) .55s both; }
+      /* Loop (4.8s): the sensor beats, three waves go out in turn, the far device lights, hold, fade in the same order. */
+      .iot-src { animation: iot-pop .45s cubic-bezier(.3,1.5,.5,1) .35s both, iot-beat 4.8s ease-in-out .9s infinite; }
+      .iot-w1 { animation: iot-wave 4.8s ease-in-out 1.05s infinite both; }
+      .iot-w2 { animation: iot-wave 4.8s ease-in-out 1.35s infinite both; }
+      .iot-w3 { animation: iot-wave 4.8s ease-in-out 1.65s infinite both; }
+      .iot-lit { animation: iot-light 4.8s ease-in-out 2.05s infinite both; }
+      @keyframes iot-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes iot-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes iot-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes iot-beat { 0%, 14%, 100% { transform: scale(1); } 5% { transform: scale(1.4); } }
+      @keyframes iot-wave {
+        0% { opacity: 0; transform: scale(.72); }
+        7%, 52% { opacity: 1; transform: scale(1); }
+        64%, 100% { opacity: 0; transform: scale(1); }
+      }
+      @keyframes iot-light {
+        0% { opacity: 0; transform: scale(.5); }
+        4% { opacity: 1; transform: scale(1.4); }
+        10%, 46% { opacity: 1; transform: scale(1); }
+        58%, 100% { opacity: 0; transform: scale(.5); }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="gln iot-dev1" pathLength="1" d="M20 71H38A11 11 0 0 1 49 82V100A11 11 0 0 1 38 111H20A11 11 0 0 1 9 100V82A11 11 0 0 1 20 71Z"/>
+    <circle class="gfill gc iot-src" cx="29" cy="91" r="7"/>
+    <g transform="translate(46 74)">
+      <path class="ghair iot-track" d="M2.4 -13.8A14 14 0 0 1 13.8 -2.4"/>
+      <path class="ghair iot-track" d="M4.9 -27.6A28 28 0 0 1 27.6 -4.9"/>
+      <path class="ghair iot-track" d="M7.3 -41.4A42 42 0 0 1 41.4 -7.3"/>
+      <path class="gink iot-w1" d="M2.4 -13.8A14 14 0 0 1 13.8 -2.4"/>
+      <path class="gink iot-w2" d="M4.9 -27.6A28 28 0 0 1 27.6 -4.9"/>
+      <path class="gink iot-w3" d="M7.3 -41.4A42 42 0 0 1 41.4 -7.3"/>
+    </g>
+    <path class="gink iot-dev2" pathLength="1" d="M92 9H102A9 9 0 0 1 111 18V28A9 9 0 0 1 102 37H92A9 9 0 0 1 83 28V18A9 9 0 0 1 92 9Z"/>
+    <circle class="iot-dim gc" cx="97" cy="23" r="5"/>
+    <circle class="gfill gc iot-lit" cx="97" cy="23" r="6"/>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">Internet of Things</text>
+    <text class="line" x="150" y="110">IoT solutions</text>
+    <text class="line" x="150" y="141">Device management</text>
+    <text class="line" x="150" y="172">Data analytics</text>
+  </g>
+</svg>

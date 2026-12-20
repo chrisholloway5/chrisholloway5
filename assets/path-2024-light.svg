@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Progressive Robot</title>
+  <desc id="d">2024 / FOUNDED. Progressive Robot: Web development, AI automation,; SEO and consultancy together. A flag on a pole standing on a base line; the flag ripples in the wind and the node at the foot of the pole pings.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    <clipPath id="flag-clip"><rect x="0" y="0" width="72" height="80"/></clipPath>
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .flag-cloth { fill: url(#g); fill-opacity: .16; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the base and the pole draw (the pole upward), the node pops, the flag unfurls from the pole. */
+      .flag-base { stroke-dasharray: 1; animation: flag-draw .4s cubic-bezier(.55,.06,.2,1) both; }
+      .flag-pole { stroke-dasharray: 1; animation: flag-draw .7s cubic-bezier(.55,.06,.2,1) .2s both; }
+      .flag-unfurl { animation: flag-open .8s cubic-bezier(.3,1.3,.5,1) .75s both; }
+      /* Loop (2.4s): a wave runs along the cloth away from the pole. The cloth rides up and down by exactly the
+         wave height at the pole, so the hoist stays pinned while the free end swings. */
+      .flag-cloth { animation: flag-run 2.4s linear infinite; }
+      .flag-ride, .flag-end { animation: flag-bob 2.4s linear infinite; }
+      /* Loop (4.8s): the node at the foot of the pole beats and pings. */
+      .flag-node { animation: flag-pop .5s cubic-bezier(.3,1.5,.5,1) .15s both, flag-beat 4.8s ease-in-out 1.8s infinite; }
+      .flag-ping { animation: flag-pulse 4.8s ease-out 1.8s infinite both; }
+      @keyframes flag-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 3% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes flag-open { from { transform: scaleX(0); opacity: 0; } 30% { opacity: 1; } to { transform: scaleX(1); opacity: 1; } }
+      @keyframes flag-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes flag-run { from { transform: translateX(0); } to { transform: translateX(48px); } }
+      @keyframes flag-bob {
+        0% { transform: translateY(0); animation-timing-function: cubic-bezier(.333,.667,.667,1); }
+        25% { transform: translateY(-4px); animation-timing-function: cubic-bezier(.333,0,.667,.333); }
+        50% { transform: translateY(0); animation-timing-function: cubic-bezier(.333,.667,.667,1); }
+        75% { transform: translateY(4px); animation-timing-function: cubic-bezier(.333,0,.667,.333); }
+        100% { transform: translateY(0); }
+      }
+      @keyframes flag-beat { 0%, 16%, 100% { transform: scale(1); } 6% { transform: scale(1.3); } }
+      @keyframes flag-pulse {
+        0% { transform: scale(1); opacity: 0; }
+        4% { transform: scale(1.05); opacity: .9; }
+        30%, 100% { transform: scale(2.1); opacity: 0; }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="gink flag-base" pathLength="1" d="M14 104H58"/>
+    <g transform="translate(36 0)">
+      <g class="flag-unfurl">
+        <g class="flag-ride">
+          <g clip-path="url(#flag-clip)">
+            <path class="gln flag-cloth" d="M-48 20Q-36 12-24 20T0 20T24 20T48 20T72 20T96 20V60Q84 68 72 60T48 60T24 60T0 60T-24 60T-48 60Z"/>
+          </g>
+          <path class="gln flag-end" d="M72 20V60"/>
+        </g>
+      </g>
+    </g>
+    <path class="gink flag-pole" pathLength="1" d="M36 104V10"/>
+    <circle class="gping flag-ping" cx="36" cy="104" r="11"/>
+    <circle class="gfill gc flag-node" cx="36" cy="104" r="8"/>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="eyebrow" x="151" y="46">2024 / FOUNDED</text>
+    <text class="title" x="148" y="88">Progressive Robot</text>
+    <text class="line" x="150" y="126">Web development, AI automation,</text>
+    <text class="line" x="150" y="157">SEO and consultancy together</text>
+  </g>
+</svg>

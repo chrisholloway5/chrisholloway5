@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Consulting</title>
+  <desc id="d">Consulting: IT governance and strategy; Service and project management; Technical SEO. A compass whose needle swings round, overshoots slightly and settles pointing up and to the right, holds, then swings again.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #f4f2f9; --muted: #b0a9c0; --accent: #b882fc; --a: #b44bf5; --b: #8b87ff; --signal: #ffffff; --hair: #3a3350; --soft: #1c1630; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .consulting-needle { transform: rotate(45deg); }
+    .consulting-n { fill: url(#g); stroke: url(#g); stroke-width: 4; stroke-linejoin: round; }
+    .consulting-s { fill: var(--ink); stroke: var(--ink); stroke-width: 4; stroke-linejoin: round; }
+    .consulting-pivot { fill: var(--soft); }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the ring draws on, the four ticks and the needle fade in. */
+      .consulting-ring { stroke-dasharray: 1; animation: consulting-draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .consulting-ticks { animation: consulting-fade .4s ease-out .55s both; }
+      .consulting-show { animation: consulting-fade .4s ease-out .6s both; }
+      /* Loop (6s): the needle swings up to its bearing, overshoots, settles, holds, then swings away again. */
+      .consulting-needle { animation: consulting-swing 6s ease-in-out 1s infinite both; }
+      .consulting-ping { animation: consulting-lock 6s ease-out 1s infinite both; }
+      @keyframes consulting-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes consulting-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes consulting-swing {
+        0%, 10% { transform: rotate(-115deg); }
+        36% { transform: rotate(63deg); }
+        45% { transform: rotate(37deg); }
+        52% { transform: rotate(49deg); }
+        58% { transform: rotate(43.5deg); }
+        63%, 86% { transform: rotate(45deg); }
+        100% { transform: rotate(-115deg); }
+      }
+      @keyframes consulting-lock {
+        0%, 60% { transform: scale(1); opacity: 0; }
+        63% { transform: scale(1.02); opacity: .8; }
+        82%, 100% { transform: scale(1.2); opacity: 0; }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <g class="consulting-ticks">
+      <path class="gink" d="M60 19V21"/>
+      <path class="gink" d="M101 60H99"/>
+      <path class="gink" d="M60 101V99"/>
+      <path class="gink" d="M19 60H21"/>
+    </g>
+    <circle class="gping consulting-ping" cx="60" cy="60" r="47"/>
+    <path class="gln consulting-ring" pathLength="1" d="M60 13A47 47 0 1 1 60 107A47 47 0 1 1 60 13Z"/>
+    <g class="consulting-show">
+      <g class="gc consulting-needle">
+        <path class="consulting-s" d="M60 92L50 60H70Z"/>
+        <path class="consulting-n" d="M60 28L70 60H50Z"/>
+        <circle class="consulting-pivot" cx="60" cy="60" r="4"/>
+      </g>
+    </g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">Consulting</text>
+    <text class="line" x="150" y="110">IT governance and strategy</text>
+    <text class="line" x="150" y="141">Service and project management</text>
+    <text class="line" x="150" y="172">Technical SEO</text>
+  </g>
+</svg>

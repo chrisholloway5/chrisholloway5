@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Software development</title>
+  <desc id="d">Software development: Web and mobile development; PHP, Laravel, Symfony, WordPress; APIs, integrations, refactoring. An editor window in which three lines of code write themselves behind a caret, hold, then clear and start again.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the window draws on, then its bar and the two dots. */
+      .code-win { stroke-dasharray: 1; animation: code-draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .code-bar { stroke-dasharray: 1; animation: code-draw .45s cubic-bezier(.55,.06,.2,1) .55s both; }
+      .code-d1 { animation: code-pop .4s cubic-bezier(.3,1.5,.5,1) .8s both; }
+      .code-d2 { animation: code-pop .4s cubic-bezier(.3,1.5,.5,1) .92s both; }
+      .code-track { animation: code-fade .4s ease-out .8s both; }
+      .code-caret { animation: code-fade .3s ease-out .95s both; }
+      /* Loop (6s): three lines are typed one after another behind the caret, hold while it blinks, clear. */
+      .code-l1 { stroke-dasharray: 1; animation: code-w1 6s linear 1.3s infinite both; }
+      .code-l2 { stroke-dasharray: 1; animation: code-w2 6s linear 1.3s infinite both; }
+      .code-l3 { stroke-dasharray: 1; animation: code-w3 6s linear 1.3s infinite both; }
+      .code-move { animation: code-type 6s linear 1.3s infinite both; }
+      .code-blink { animation: code-wink 6s ease-in-out 1.3s infinite both; }
+      @keyframes code-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes code-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes code-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes code-w1 {
+        0% { stroke-dashoffset: 1; opacity: 0; }
+        2% { stroke-dashoffset: .833; opacity: 1; }
+        12%, 80% { stroke-dashoffset: 0; opacity: 1; }
+        86%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes code-w2 {
+        0%, 15% { stroke-dashoffset: 1; opacity: 0; }
+        17% { stroke-dashoffset: .833; opacity: 1; }
+        27%, 80% { stroke-dashoffset: 0; opacity: 1; }
+        86%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes code-w3 {
+        0%, 30% { stroke-dashoffset: 1; opacity: 0; }
+        32% { stroke-dashoffset: .75; opacity: 1; }
+        38%, 80% { stroke-dashoffset: 0; opacity: 1; }
+        86%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes code-type {
+        0% { transform: translate(-24px, -30px); }
+        12% { transform: translate(20px, -30px); }
+        15% { transform: translate(-10px, -15px); }
+        27% { transform: translate(40px, -15px); }
+        30% { transform: translate(-24px, 0); }
+        38%, 82% { transform: translate(0, 0); }
+        90%, 100% { transform: translate(-24px, -30px); }
+      }
+      @keyframes code-wink { 0%, 42% { opacity: 1; } 46%, 50% { opacity: .15; } 54%, 58% { opacity: 1; } 62%, 66% { opacity: .15; } 70%, 100% { opacity: 1; } }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="gln code-win" pathLength="1" d="M60 16H100A12 12 0 0 1 112 28V92A12 12 0 0 1 100 104H20A12 12 0 0 1 8 92V28A12 12 0 0 1 20 16Z"/>
+    <path class="gln code-bar" pathLength="1" d="M8 40H112"/>
+    <circle class="gfill gc code-d1" cx="25" cy="28" r="4.5"/>
+    <circle class="gfill gc code-d2" cx="39" cy="28" r="4.5"/>
+    <path class="ghair code-track" d="M24 56H68"/>
+    <path class="gink code-l1" pathLength="1" d="M24 56H68"/>
+    <path class="ghair code-track" d="M38 71H88"/>
+    <path class="gln code-l2" pathLength="1" d="M38 71H88"/>
+    <path class="ghair code-track" d="M24 86H48"/>
+    <path class="gink code-l3" pathLength="1" d="M24 86H48"/>
+    <g class="code-caret"><g class="code-move"><path class="gln code-blink" d="M60 82V90"/></g></g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="title" x="148" y="72">Software development</text>
+    <text class="line" x="150" y="110">Web and mobile development</text>
+    <text class="line" x="150" y="141">PHP, Laravel, Symfony, WordPress</text>
+    <text class="line" x="150" y="172">APIs, integrations, refactoring</text>
+  </g>
+</svg>

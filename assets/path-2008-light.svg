@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Servers and networks</title>
+  <desc id="d">2008 TO 2012. Servers and networks: Co-founded a company: managed; hosting, Linux and networks. A server rack of three units whose status lights blink in sequence; a signal then leaves along a network link to a node that pings.</desc>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
+      <stop class="sa" offset="0"/>
+      <stop class="sb" offset="1"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    svg { --ink: #1d1729; --muted: #5d5672; --accent: #5f2dee; --a: #ab35f2; --b: #7a75ff; --signal: #4c1fd1; --hair: #d9d3e8; --soft: #f1ecfb; }
+    .sa { stop-color: var(--a); } .sb { stop-color: var(--b); }
+    .eyebrow { font: 600 21px ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace; letter-spacing: 3.4px; fill: var(--accent); }
+    .title { font: 700 34px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--ink); }
+    .line { font: 400 23px "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; fill: var(--muted); }
+    .gln { fill: none; stroke: url(#g); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gink { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .ghair { fill: none; stroke: var(--hair); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gfill { fill: url(#g); }
+    .ginkf { fill: var(--ink); }
+    .gmark { fill: none; stroke: var(--soft); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .gping { fill: none; stroke: url(#g); stroke-width: 5; opacity: 0; }
+    .gc, .gping { transform-box: fill-box; transform-origin: center; }
+    .rack-sig { fill: none; stroke: var(--signal); stroke-width: 9; stroke-linecap: round; stroke-dasharray: .0001 1; stroke-dashoffset: .0002; opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .text { animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      /* Entrance, once: the rack draws on, its shelves follow, lights and lines appear top to bottom. */
+      .rack-frame { stroke-dasharray: 1; animation: rack-draw .9s cubic-bezier(.55,.06,.2,1) both; }
+      .rack-s1 { stroke-dasharray: 1; animation: rack-draw .4s cubic-bezier(.55,.06,.2,1) .5s both; }
+      .rack-s2 { stroke-dasharray: 1; animation: rack-draw .4s cubic-bezier(.55,.06,.2,1) .65s both; }
+      .rack-p1 { animation: rack-pop .4s cubic-bezier(.3,1.5,.5,1) .75s both; }
+      .rack-p2 { animation: rack-pop .4s cubic-bezier(.3,1.5,.5,1) .87s both; }
+      .rack-p3 { animation: rack-pop .4s cubic-bezier(.3,1.5,.5,1) .99s both; }
+      .rack-n1 { stroke-dasharray: 1; animation: rack-draw .35s ease-out .8s both; }
+      .rack-n2 { stroke-dasharray: 1; animation: rack-draw .35s ease-out .92s both; }
+      .rack-n3 { stroke-dasharray: 1; animation: rack-draw .35s ease-out 1.04s both; }
+      .rack-link { animation: rack-fade .4s ease-out .9s both; }
+      .rack-pn { animation: rack-pop .4s cubic-bezier(.3,1.5,.5,1) 1.05s both; }
+      /* Loop (5s): the lights blink top to bottom, a signal leaves along the link, the far node pings. */
+      .rack-l1 { animation: rack-blink 5s ease-in-out 1.3s infinite both; }
+      .rack-l2 { animation: rack-blink 5s ease-in-out 1.8s infinite both; }
+      .rack-l3 { animation: rack-blink 5s ease-in-out 2.3s infinite both; }
+      .rack-sig { animation: rack-travel 5s linear 1.3s infinite both; }
+      .rack-node { animation: rack-beat 5s ease-in-out 1.3s infinite both; }
+      .rack-ping { animation: rack-ring 5s ease-out 1.3s infinite both; }
+      @keyframes rack-draw { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes rack-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes rack-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      @keyframes rack-blink {
+        0% { opacity: .3; transform: scale(1); }
+        5% { opacity: 1; transform: scale(1.3); }
+        12% { opacity: 1; transform: scale(1); }
+        24%, 100% { opacity: .3; transform: scale(1); }
+      }
+      @keyframes rack-travel {
+        0%, 38% { stroke-dashoffset: .0002; opacity: 0; }
+        41% { stroke-dashoffset: -.16; opacity: 1; }
+        54% { stroke-dashoffset: -.9; opacity: 1; }
+        57%, 100% { stroke-dashoffset: -.99; opacity: 0; }
+      }
+      @keyframes rack-beat { 0%, 54%, 70%, 100% { transform: scale(1); } 60% { transform: scale(1.4); } }
+      @keyframes rack-ring {
+        0%, 54% { transform: scale(1); opacity: 0; }
+        57% { transform: scale(1.1); opacity: .9; }
+        76%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+    }
+  </style>
+  <!-- The glyph: a 120 x 120 drawing. -->
+  <g transform="translate(6 40)">
+    <path class="ghair rack-link" d="M84 88H97L108 77"/>
+    <path class="gln rack-frame" pathLength="1" d="M46 13H72A12 12 0 0 1 84 25V91A12 12 0 0 1 72 103H20A12 12 0 0 1 8 91V25A12 12 0 0 1 20 13Z"/>
+    <path class="gln rack-s1" pathLength="1" d="M8 43H84"/>
+    <path class="gln rack-s2" pathLength="1" d="M8 73H84"/>
+    <g class="gc rack-p1"><circle class="gfill gc rack-l1" cx="26" cy="28" r="6"/></g>
+    <path class="gink rack-n1" pathLength="1" d="M44 28H66"/>
+    <g class="gc rack-p2"><circle class="gfill gc rack-l2" cx="26" cy="58" r="6"/></g>
+    <path class="gink rack-n2" pathLength="1" d="M44 58H66"/>
+    <g class="gc rack-p3"><circle class="gfill gc rack-l3" cx="26" cy="88" r="6"/></g>
+    <path class="gink rack-n3" pathLength="1" d="M44 88H66"/>
+    <path class="rack-sig" pathLength="1" d="M84 88H97L108 77"/>
+    <circle class="gping rack-ping" cx="108" cy="77" r="6"/>
+    <g class="gc rack-pn"><circle class="gfill gc rack-node" cx="108" cy="77" r="6"/></g>
+  </g>
+  <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
+  <g class="text">
+    <text class="eyebrow" x="151" y="46">2008 TO 2012</text>
+    <text class="title" x="148" y="88">Servers and networks</text>
+    <text class="line" x="150" y="126">Co-founded a company: managed</text>
+    <text class="line" x="150" y="157">hosting, Linux and networks</text>
+  </g>
+</svg>
