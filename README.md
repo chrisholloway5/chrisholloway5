@@ -107,7 +107,7 @@ I'm the founder and director of [Progressive Robot](https://www.progressiverobot
   <img src="assets/origin-light.svg" alt="A two-line BASIC program types itself, then runs and prints HELLO, WORLD forever: where it started, on a ZX Spectrum in 1989.">
 </picture>
 
-It started in 1989 with a ZX Spectrum. I was seven, typing in BASIC to see what the machine would do. Later I hacked my way into my brother's 486 SX-25 because he wouldn't let me play Monkey Island. That curiosity never went away.
+It started in 1989 with a ZX Spectrum. I was 7 years old, typing in BASIC to see what the machine would do. Within 1 year, I hacked my way into my brother's 486 SX-25 because he wouldn't let me play Monkey Island. That curiosity never went away.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generations-dark.svg">
