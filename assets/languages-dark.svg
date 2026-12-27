@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t d">
   <title id="t">Most-used languages</title>
-  <desc id="d">Share of code by language across my own repositories: TypeScript 63.0%, PHP 14.2%, Rust 11.4%, JavaScript 9.7%, CSS 1.0%, Python 0.4%, Other 0.3%.</desc>
+  <desc id="d">Share of code by language across my own repositories: TypeScript 76.0%, PHP 9.1%, Rust 7.4%, JavaScript 6.3%, CSS 0.8%, Python 0.2%, Other 0.2%.</desc>
   <defs>
     <clipPath id="bar"><rect x="4" y="8" width="1192" height="26" rx="13"/></clipPath>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
@@ -27,41 +27,41 @@
     }
   </style>
   <g clip-path="url(#bar)">
-      <rect class="seg" style="fill:#a78bfa;animation-delay:0.2s" x="4" y="8" width="751.1" height="26"/>
-      <rect class="seg" style="fill:#e879f9;animation-delay:0.4s" x="754.5" y="8" width="169.4" height="26"/>
-      <rect class="seg" style="fill:#60a5fa;animation-delay:0.5s" x="923.2" y="8" width="136.8" height="26"/>
-      <rect class="seg" style="fill:#f472b6;animation-delay:0.7s" x="1059.5" y="8" width="116.5" height="26"/>
-      <rect class="seg" style="fill:#22d3ee;animation-delay:0.8s" x="1175.4" y="8" width="12.8" height="26"/>
-      <rect class="seg" style="fill:#a39bbd;animation-delay:1s" x="1187.6" y="8" width="5.2" height="26"/>
-      <rect class="seg" style="fill:#4a4560;animation-delay:1.2s" x="1192.2" y="8" width="4.4" height="26"/>
+      <rect class="seg" style="fill:#a78bfa;animation-delay:0.2s" x="4" y="8" width="906.6" height="26"/>
+      <rect class="seg" style="fill:#e879f9;animation-delay:0.4s" x="910" y="8" width="109.4" height="26"/>
+      <rect class="seg" style="fill:#60a5fa;animation-delay:0.5s" x="1018.7" y="8" width="88.4" height="26"/>
+      <rect class="seg" style="fill:#f472b6;animation-delay:0.7s" x="1106.5" y="8" width="75.5" height="26"/>
+      <rect class="seg" style="fill:#22d3ee;animation-delay:0.8s" x="1181.3" y="8" width="9.8" height="26"/>
+      <rect class="seg" style="fill:#a39bbd;animation-delay:1s" x="1190.5" y="8" width="3.5" height="26"/>
+      <rect class="seg" style="fill:#4a4560;animation-delay:1.2s" x="1193.5" y="8" width="3.1" height="26"/>
       <rect class="sheen" x="-260" y="8" width="260" height="26"/>
   </g>
   <g class="lg" style="animation-delay:0.5s">
     <circle cx="13" cy="75" r="9" style="fill:#a78bfa"/>
-    <text class="name" x="34" y="84">TypeScript <tspan class="pct">63.0%</tspan></text>
+    <text class="name" x="34" y="84">TypeScript <tspan class="pct">76.0%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:0.6s">
     <circle cx="312" cy="75" r="9" style="fill:#e879f9"/>
-    <text class="name" x="333" y="84">PHP <tspan class="pct">14.2%</tspan></text>
+    <text class="name" x="333" y="84">PHP <tspan class="pct">9.1%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:0.7s">
     <circle cx="611" cy="75" r="9" style="fill:#60a5fa"/>
-    <text class="name" x="632" y="84">Rust <tspan class="pct">11.4%</tspan></text>
+    <text class="name" x="632" y="84">Rust <tspan class="pct">7.4%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:0.8s">
     <circle cx="910" cy="75" r="9" style="fill:#f472b6"/>
-    <text class="name" x="931" y="84">JavaScript <tspan class="pct">9.7%</tspan></text>
+    <text class="name" x="931" y="84">JavaScript <tspan class="pct">6.3%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:0.9s">
     <circle cx="13" cy="121" r="9" style="fill:#22d3ee"/>
-    <text class="name" x="34" y="130">CSS <tspan class="pct">1.0%</tspan></text>
+    <text class="name" x="34" y="130">CSS <tspan class="pct">0.8%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:1s">
     <circle cx="312" cy="121" r="9" style="fill:#a39bbd"/>
-    <text class="name" x="333" y="130">Python <tspan class="pct">0.4%</tspan></text>
+    <text class="name" x="333" y="130">Python <tspan class="pct">0.2%</tspan></text>
   </g>
   <g class="lg" style="animation-delay:1s">
     <circle cx="611" cy="121" r="9" style="fill:#4a4560"/>
-    <text class="name" x="632" y="130">Other <tspan class="pct">0.3%</tspan></text>
+    <text class="name" x="632" y="130">Other <tspan class="pct">0.2%</tspan></text>
   </g>
 </svg>
