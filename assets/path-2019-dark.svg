@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
   <title id="t">Freelance consultant</title>
-  <desc id="d">2019 TO 2024. Freelance consultant: Integrations, SEO, automation; and legacy systems. A compass whose needle swings round, overshoots slightly and settles pointing up and to the right, holds, then swings again.</desc>
+  <desc id="d">2018 TO 2023. Freelance consultant: Integrations, SEO, automation; and legacy systems. A compass whose needle swings round, overshoots slightly and settles pointing up and to the right, holds, then swings again.</desc>
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
       <stop class="sa" offset="0"/>
@@ -74,7 +74,7 @@
   </g>
   <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
   <g class="text">
-    <text class="eyebrow" x="151" y="46">2019 TO 2024</text>
+    <text class="eyebrow" x="151" y="46">2018 TO 2023</text>
     <text class="title" x="148" y="88">Freelance consultant</text>
     <text class="line" x="150" y="126">Integrations, SEO, automation</text>
     <text class="line" x="150" y="157">and legacy systems</text>

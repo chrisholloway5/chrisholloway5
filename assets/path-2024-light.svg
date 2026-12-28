@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-labelledby="t d">
   <title id="t">Progressive Robot</title>
-  <desc id="d">2024 / FOUNDED. Progressive Robot: Web development, AI automation,; SEO and consultancy together. A flag on a pole standing on a base line; the flag ripples in the wind and the node at the foot of the pole pings.</desc>
+  <desc id="d">2023 / FOUNDED. Progressive Robot: Web development, AI automation,; SEO and consultancy together. A flag on a pole standing on a base line; the flag ripples in the wind and the node at the foot of the pole pings.</desc>
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="112">
       <stop class="sa" offset="0"/>
@@ -75,7 +75,7 @@
   </g>
   <!-- EDIT: the words (keep the title under 22 characters and each line under 32) -->
   <g class="text">
-    <text class="eyebrow" x="151" y="46">2024 / FOUNDED</text>
+    <text class="eyebrow" x="151" y="46">2023 / FOUNDED</text>
     <text class="title" x="148" y="88">Progressive Robot</text>
     <text class="line" x="150" y="126">Web development, AI automation,</text>
     <text class="line" x="150" y="157">SEO and consultancy together</text>
