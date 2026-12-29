@@ -27,12 +27,12 @@
     }
   </style>
   <g clip-path="url(#bar)">
-      <rect class="seg" style="fill:#6d28d9;animation-delay:0.2s" x="4" y="8" width="927.8" height="26"/>
-      <rect class="seg" style="fill:#c026d3;animation-delay:0.4s" x="931.2" y="8" width="97.4" height="26"/>
-      <rect class="seg" style="fill:#2563eb;animation-delay:0.5s" x="1028" y="8" width="78.8" height="26"/>
-      <rect class="seg" style="fill:#db2777;animation-delay:0.7s" x="1106.2" y="8" width="67.2" height="26"/>
-      <rect class="seg" style="fill:#0e7490;animation-delay:0.8s" x="1172.8" y="8" width="18.9" height="26"/>
-      <rect class="seg" style="fill:#7c6f9c;animation-delay:1s" x="1191.1" y="8" width="3.2" height="26"/>
+      <rect class="seg" style="fill:#6d28d9;animation-delay:0.2s" x="4" y="8" width="927.5" height="26"/>
+      <rect class="seg" style="fill:#c026d3;animation-delay:0.4s" x="930.9" y="8" width="97.4" height="26"/>
+      <rect class="seg" style="fill:#2563eb;animation-delay:0.5s" x="1027.8" y="8" width="78.7" height="26"/>
+      <rect class="seg" style="fill:#db2777;animation-delay:0.7s" x="1105.9" y="8" width="67.2" height="26"/>
+      <rect class="seg" style="fill:#0e7490;animation-delay:0.8s" x="1172.5" y="8" width="18.9" height="26"/>
+      <rect class="seg" style="fill:#7c6f9c;animation-delay:1s" x="1190.8" y="8" width="3.5" height="26"/>
       <rect class="seg" style="fill:#b9b3c9;animation-delay:1.2s" x="1193.8" y="8" width="2.8" height="26"/>
       <rect class="sheen" x="-260" y="8" width="260" height="26"/>
   </g>
